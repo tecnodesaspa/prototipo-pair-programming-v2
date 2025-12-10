@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>Términos de Servicio</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&amp;display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#13ec5b",
+            "background-light": "#f6f8f6",
+            "background-dark": "#102216",
+            "text-light": "#0d1b12",
+            "text-dark": "#f6f8f6",
+            "card-light": "#ffffff",
+            "card-dark": "#182c1f",
+            "border-light": "#cfe7d7",
+            "border-dark": "#2a4b36"
+          },
+          fontFamily: {
+            "display": ["Lexend", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+  <style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-display">
+  <div class="relative flex min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+    <div class="layout-container flex h-full grow flex-col">
+      <div class="md:px-10 lg:px-20 xl:px-40 flex flex-1 justify-center">
+        <div class="layout-content-container flex flex-col flex-1">
+          <header
+            class="relative flex items-center justify-between whitespace-nowrap border-b border-solid border-border-light dark:border-border-dark px-4 md:px-10 py-3">
+            <div class="flex items-center gap-8">
+              <div class="flex items-center gap-4 text-text-light dark:text-text-dark">
+                <div class="size-6 text-primary">
+                  <svg fill="currentColor" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                    <g clip-path="url(#clip0_6_535)">
+                      <path clip-rule="evenodd"
+                        d="M47.2426 24L24 47.2426L0.757355 24L24 0.757355L47.2426 24ZM12.2426 21H35.7574L24 9.24264L12.2426 21Z"
+                        fill-rule="evenodd"></path>
+                    </g>
+                    <defs>
+                      <clippath id="clip0_6_535">
+                        <rect fill="white" height="48" width="48"></rect>
+                      </clippath>
+                    </defs>
+                  </svg>
+                </div>
+                <a href="/"
+                  class="text-text-light dark:text-text-dark text-lg font-bold leading-tight tracking-[-0.015em]">
+                  PairProgramming</a>
+              </div>
+            </div>
+            <nav id="navMenu" class="hidden lg:flex flex-1 justify-end gap-8">
+              <div class="flex items-center gap-9">
+                <a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal"
+                  href="/cursos">Cursos</a>
+                <a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal" href="/rutas">Rutas de
+                  Aprendizaje</a>
+                <a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal" href="/blog">Blog</a>
+                <a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal"
+                  href="/precios">Precios</a>
+              </div>
+              <div class="hidden lg:flex items-center gap-4">
+                <a href="/perfil" class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10"
+                  data-alt="User profile picture" style='background-image: url("../assets/imgs/no-profile.jpg");'>
+                </a>
+              </div>
+            </nav>
+            <div class="lg:hidden flex items-center gap-2">
+              <a href="/perfil" class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10"
+                data-alt="User profile picture" style='background-image: url("../assets/imgs/no-profile.jpg");'>
+              </a>
+              <button id="btnMenu" class="text-text-light dark:text-text-dark p-2">
+                <span class="material-symbols-outlined text-3xl">menu</span>
+              </button>
+            </div>
+          </header>
+          <!-- Main Content Area -->
+          <main class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 md:py-16">
+            <div class="flex flex-col md:flex-row gap-8 lg:gap-16">
+              <!-- Sticky Navigation Sidebar -->
+              <aside class="w-full md:w-64 lg:w-72 md:sticky top-28 self-start">
+                <nav class="flex flex-col space-y-2">
+                  <h3
+                    class="font-bold text-gray-900 dark:text-gray-100 px-3 pb-2 border-b border-gray-200/50 dark:border-white/10">
+                    Secciones</h3>
+                  <a class="group flex items-center px-3 py-2 text-sm font-medium rounded-md text-gray-600 dark:text-gray-400 hover:bg-gray-200/50 dark:hover:bg-white/10 hover:text-gray-900 dark:hover:text-white"
+                    href="#section-1">1. Aceptación de los Términos</a>
+                  <a class="group flex items-center px-3 py-2 text-sm font-medium rounded-md text-gray-600 dark:text-gray-400 hover:bg-gray-200/50 dark:hover:bg-white/10 hover:text-gray-900 dark:hover:text-white"
+                    href="#section-2">2. Cuentas de Usuario</a>
+                  <a class="group flex items-center px-3 py-2 text-sm font-medium rounded-md text-gray-600 dark:text-gray-400 hover:bg-gray-200/50 dark:hover:bg-white/10 hover:text-gray-900 dark:hover:text-white"
+                    href="#section-3">3. Uso de la Plataforma</a>
+                  <a class="group flex items-center px-3 py-2 text-sm font-medium rounded-md text-gray-600 dark:text-gray-400 hover:bg-gray-200/50 dark:hover:bg-white/10 hover:text-gray-900 dark:hover:text-white"
+                    href="#section-4">4. Pagos y Suscripciones</a>
+                  <a class="group flex items-center px-3 py-2 text-sm font-medium rounded-md text-gray-600 dark:text-gray-400 hover:bg-gray-200/50 dark:hover:bg-white/10 hover:text-gray-900 dark:hover:text-white"
+                    href="#section-5">5. Propiedad Intelectual</a>
+                  <a class="group flex items-center px-3 py-2 text-sm font-medium rounded-md text-gray-600 dark:text-gray-400 hover:bg-gray-200/50 dark:hover:bg-white/10 hover:text-gray-900 dark:hover:text-white"
+                    href="#section-6">6. Limitación de Responsabilidad</a>
+                  <a class="group flex items-center px-3 py-2 text-sm font-medium rounded-md text-gray-600 dark:text-gray-400 hover:bg-gray-200/50 dark:hover:bg-white/10 hover:text-gray-900 dark:hover:text-white"
+                    href="#section-7">7. Modificaciones y Contacto</a>
+                </nav>
+              </aside>
+              <!-- Content -->
+              <div class="flex-1 min-w-0">
+                <!-- PageHeading -->
+                <div class="pb-8 border-b border-gray-200/50 dark:border-white/10">
+                  <p class="text-gray-900 dark:text-gray-100 text-4xl font-black leading-tight tracking-[-0.033em]">
+                    Términos de Servicio</p>
+                  <p class="text-primary/80 dark:text-primary/70 text-base font-normal leading-normal mt-3">Última
+                    actualización: 26 de Octubre, 2023</p>
+                </div>
+                <div
+                  class="prose prose-lg dark:prose-invert max-w-none text-gray-700 dark:text-gray-300 mt-8 space-y-8">
+                  <p>Bienvenido a nuestra plataforma de escuela de programación. Al acceder o utilizar nuestro servicio,
+                    usted acepta estar sujeto a estos Términos de Servicio. Si no está de acuerdo con alguna parte de
+                    los términos, no podrá acceder al servicio.</p>
+                  <div class="scroll-mt-24" id="section-1">
+                    <h2 class="text-2xl font-bold text-gray-900 dark:text-gray-100">1. Aceptación de los Términos</h2>
+                    <p class="mt-4">Al crear una cuenta y utilizar nuestra plataforma, usted confirma que ha leído,
+                      entendido y aceptado estar legalmente obligado por estos Términos de Servicio y nuestra Política
+                      de Privacidad. Estos términos se aplican a todos los visitantes, usuarios y otras personas que
+                      accedan o utilicen el Servicio.</p>
+                  </div>
+                  <div class="scroll-mt-24" id="section-2">
+                    <h2 class="text-2xl font-bold text-gray-900 dark:text-gray-100">2. Cuentas de Usuario</h2>
+                    <p class="mt-4">Usted es responsable de salvaguardar la contraseña que utiliza para acceder al
+                      Servicio y de cualquier actividad o acción bajo su contraseña. Acuerda no divulgar su contraseña a
+                      terceros y debe notificarnos inmediatamente al tomar conocimiento de cualquier violación de
+                      seguridad o uso no autorizado de su cuenta.</p>
+                  </div>
+                  <div class="scroll-mt-24" id="section-3">
+                    <h2 class="text-2xl font-bold text-gray-900 dark:text-gray-100">3. Uso de la Plataforma</h2>
+                    <p class="mt-4">Nuestra plataforma le otorga una licencia limitada, no exclusiva e intransferible
+                      para acceder y ver los cursos y contenido asociado para los cuales ha pagado todas las tarifas
+                      requeridas, únicamente para sus fines personales, no comerciales y educativos, de acuerdo con
+                      estos Términos.</p>
+                  </div>
+                  <div class="scroll-mt-24" id="section-4">
+                    <h2 class="text-2xl font-bold text-gray-900 dark:text-gray-100">4. Pagos y Suscripciones</h2>
+                    <p class="mt-4">Algunas partes del Servicio están disponibles solo mediante la compra de una
+                      suscripción. Usted será facturado de forma recurrente y por adelantado (ciclo de facturación). Los
+                      ciclos de facturación se establecen ya sea mensual o anualmente, dependiendo del tipo de plan de
+                      suscripción que seleccione al comprar una Suscripción.</p>
+                  </div>
+                  <div class="scroll-mt-24" id="section-5">
+                    <h2 class="text-2xl font-bold text-gray-900 dark:text-gray-100">5. Propiedad Intelectual</h2>
+                    <p class="mt-4">El Servicio y su contenido original (excluyendo el Contenido proporcionado por los
+                      usuarios), características y funcionalidad son y seguirán siendo propiedad exclusiva de CodeFlow y
+                      sus licenciantes. El Servicio está protegido por derechos de autor, marcas registradas y otras
+                      leyes tanto de nuestro país como de países extranjeros.</p>
+                  </div>
+                  <div class="scroll-mt-24" id="section-6">
+                    <h2 class="text-2xl font-bold text-gray-900 dark:text-gray-100">6. Limitación de Responsabilidad
+                    </h2>
+                    <p class="mt-4">En ningún caso CodeFlow, ni sus directores, empleados, socios, agentes, proveedores
+                      o afiliados, serán responsables de daños indirectos, incidentales, especiales, consecuentes o
+                      punitivos, incluyendo, sin limitación, pérdida de beneficios, datos, uso, buena voluntad u otras
+                      pérdidas intangibles.</p>
+                  </div>
+                  <div class="scroll-mt-24" id="section-7">
+                    <h2 class="text-2xl font-bold text-gray-900 dark:text-gray-100">7. Modificaciones y Contacto</h2>
+                    <p class="mt-4">Nos reservamos el derecho, a nuestra sola discreción, de modificar o reemplazar
+                      estos Términos en cualquier momento. Si tiene alguna pregunta sobre estos Términos, por favor
+                      contáctenos a través de nuestro formulario de contacto o enviando un correo a legal@codeflow.com.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </main>
+          <!-- Footer -->
+          <footer class="border-t border-border-light dark:border-border-dark mt-10 py-10 px-4">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+              <div class="flex flex-col gap-4">
+                <h4 class="font-bold text-text-light dark:text-text-dark">Escuela</h4>
+                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary" href="/nosotros">Sobre
+                  nosotros</a>
+                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary" href="/blog">Blog</a>
+                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary"
+                  href="/carreras">Carreras</a>
+              </div>
+              <div class="flex flex-col gap-4">
+                <h4 class="font-bold text-text-light dark:text-text-dark">Cursos</h4>
+                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary" href="/curso">Desarrollo
+                  Web</a>
+                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary" href="/curso">Ciencia de
+                  Datos</a>
+                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary" href="/curso">Diseño
+                  UI/UX</a>
+              </div>
+              <div class="flex flex-col gap-4">
+                <h4 class="font-bold text-text-light dark:text-text-dark">Comunidad</h4>
+                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary" href="/foro">Foros</a>
+                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary"
+                  href="/eventos">Eventos</a>
+                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary"
+                  href="/mentores">Mentores</a>
+              </div>
+              <div class="flex flex-col gap-4">
+                <h4 class="font-bold text-text-light dark:text-text-dark">Legal</h4>
+                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary"
+                  href="/terminos">Términos de Servicio</a>
+                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary"
+                  href="/politicas">Política de Privacidad</a>
+              </div>
+            </div>
+            <div
+              class="mt-10 pt-8 border-t border-border-light dark:border-border-dark flex justify-between items-center">
+              <p class="text-sm text-text-light/70 dark:text-text-dark/70">© 2024 Escuela de Programación.
+                Todos los derechos reservados.</p>
+            </div>
+          </footer>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="../main.js"></script>
+</body>
+
+</html>

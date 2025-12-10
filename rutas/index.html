@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html class="light" lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Rutas de Aprendizaje</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;700;800;900&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13ec5b",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#102216",
+                        "text-light": "#0d1b12",
+                        "text-dark": "#f6f8f6",
+                        "card-light": "#ffffff",
+                        "card-dark": "#182c1f",
+                        "border-light": "#cfe7d7",
+                        "border-dark": "#2a4b36"
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-display">
+    <div class="relative flex min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+        <div class="layout-container flex h-full grow flex-col">
+            <div class="md:px-10 lg:px-20 xl:px-40 flex flex-1 justify-center">
+                <div class="layout-content-container flex flex-col flex-1">
+                    <header
+                        class="relative flex items-center justify-between whitespace-nowrap border-b border-solid border-border-light dark:border-border-dark px-4 md:px-10 py-3">
+                        <div class="flex items-center gap-8">
+                            <div class="flex items-center gap-4 text-text-light dark:text-text-dark">
+                                <div class="size-6 text-primary">
+                                    <svg fill="currentColor" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                                        <g clip-path="url(#clip0_6_535)">
+                                            <path clip-rule="evenodd"
+                                                d="M47.2426 24L24 47.2426L0.757355 24L24 0.757355L47.2426 24ZM12.2426 21H35.7574L24 9.24264L12.2426 21Z"
+                                                fill-rule="evenodd"></path>
+                                        </g>
+                                        <defs>
+                                            <clippath id="clip0_6_535">
+                                                <rect fill="white" height="48" width="48"></rect>
+                                            </clippath>
+                                        </defs>
+                                    </svg>
+                                </div>
+                                <a href="/"
+                                    class="text-text-light dark:text-text-dark text-lg font-bold leading-tight tracking-[-0.015em]">
+                                    PairProgramming</a>
+                            </div>
+                        </div>
+                        <nav id="navMenu" class="hidden lg:flex flex-1 justify-end gap-8">
+                            <div class="flex items-center gap-9">
+                                <a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal"
+                                    href="/cursos">Cursos</a>
+                                <a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal"
+                                    href="/rutas">Rutas de
+                                    Aprendizaje</a>
+                                <a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal"
+                                    href="/blog">Blog</a>
+                                <a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal"
+                                    href="/precios">Precios</a>
+                            </div>
+                            <div class="hidden lg:flex items-center gap-4">
+                                <a href="/perfil"
+                                    class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10"
+                                    data-alt="User profile picture"
+                                    style='background-image: url("../assets/imgs/no-profile.jpg");'>
+                                </a>
+                            </div>
+                        </nav>
+                        <div class="lg:hidden flex items-center gap-2">
+                            <a href="/perfil" class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10"
+                                data-alt="User profile picture"
+                                style='background-image: url("../assets/imgs/no-profile.jpg");'>
+                            </a>
+                            <button id="btnMenu" class="text-text-light dark:text-text-dark p-2">
+                                <span class="material-symbols-outlined text-3xl">menu</span>
+                            </button>
+                        </div>
+                    </header>
+                    <main>
+                        <div class="text-center px-4 py-16">
+                            <h1 class="text-4xl md:text-5xl font-extrabold text-text-light dark:text-text-dark">Rutas de
+                                Aprendizaje</h1>
+                            <p class="mt-4 max-w-2xl mx-auto text-lg text-text-light/80 dark:text-text-dark/80">
+                                Conviértete en especialista. Sigue nuestros itinerarios de cursos diseñados por expertos
+                                para dominar un área específica.</p>
+                        </div>
+                        <div class="flex flex-col gap-10 px-4 py-6">
+                            <div
+                                class="flex flex-col md:flex-row gap-6 p-6 rounded-xl border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark overflow-hidden">
+                                <div class="flex-shrink-0 md:w-1/3">
+                                    <div class="relative w-full aspect-video md:aspect-auto md:h-full rounded-lg bg-cover bg-center"
+                                        style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDH4G12cTLoiwYKAnTzsoWazEnHjdLFOF4ispjZeMTRQBLvZOr37Z1T6Xey5Zlf-K_mDQSg1xxmL1yZdelz5X5gsFyfGbyJBnPtFZaloCKmDznb4MuuSiilQi4x4cMM9h3IEO-A1RGf_oy6ak-1nHMmEGNyfPg-uK8EUTIQ4z7L4B8KfuK1yE-657UQmIKzqgZHv1bQeYRki60QWozm2EBjfsndm_x520dNT95HNaGaaqoACYCZm86Vs2Q8L0r0u6DLAA876dnZeThy');">
+                                        <div class="absolute inset-0 bg-black/50 flex items-center justify-center p-4">
+                                            <div class="text-center">
+                                                <div class="text-primary mb-2">
+                                                    <span class="material-symbols-outlined text-5xl">devices</span>
+                                                </div>
+                                                <h2 class="text-2xl font-bold text-white">Desarrollo Frontend</h2>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="flex-1 flex flex-col gap-4 justify-between">
+                                    <div>
+                                        <div class="flex justify-between items-center mb-2">
+                                            <span
+                                                class="text-sm font-semibold text-text-light dark:text-text-dark">Progreso</span>
+                                            <span class="text-sm font-bold text-primary">60%</span>
+                                        </div>
+                                        <div class="w-full bg-primary/20 rounded-full h-2.5">
+                                            <div class="bg-primary h-2.5 rounded-full" style="width: 60%"></div>
+                                        </div>
+                                        <p class="text-sm text-text-light/70 dark:text-text-dark/70 mt-4">Domina las
+                                            tecnologías para crear interfaces web interactivas y dinámicas. Desde HTML y
+                                            CSS hasta frameworks modernos de JavaScript.</p>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-bold text-text-light dark:text-text-dark mb-2">Cursos Incluidos:
+                                            5</h4>
+                                        <div
+                                            class="flex items-center gap-2 mb-4 text-sm text-text-light/80 dark:text-text-dark/80">
+                                            <span class="material-symbols-outlined text-base">book</span>
+                                            <span>HTML y CSS a Profundidad</span>
+                                            <span class="material-symbols-outlined text-base">arrow_forward</span>
+                                            <span>JavaScript Moderno</span>
+                                            <span class="material-symbols-outlined text-base">arrow_forward</span>
+                                            <span>React.js desde Cero</span>
+                                        </div>
+                                        <h4 class="font-bold text-text-light dark:text-text-dark mb-2">Habilidades que
+                                            adquirirás:</h4>
+                                        <div class="flex flex-wrap gap-2">
+                                            <span
+                                                class="text-xs font-semibold text-blue-500 bg-blue-500/20 px-2 py-1 rounded-full">React</span>
+                                            <span
+                                                class="text-xs font-semibold text-yellow-500 bg-yellow-500/20 px-2 py-1 rounded-full">JavaScript</span>
+                                            <span
+                                                class="text-xs font-semibold text-indigo-500 bg-indigo-500/20 px-2 py-1 rounded-full">CSS</span>
+                                            <span
+                                                class="text-xs font-semibold text-red-500 bg-red-500/20 px-2 py-1 rounded-full">HTML5</span>
+                                        </div>
+                                    </div>
+                                    <button
+                                        class="mt-4 w-full flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-background-dark text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary/80 transition-colors">Continuar
+                                        Ruta</button>
+                                </div>
+                            </div>
+                            <div
+                                class="flex flex-col md:flex-row gap-6 p-6 rounded-xl border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark overflow-hidden">
+                                <div class="flex-shrink-0 md:w-1/3">
+                                    <div class="relative w-full aspect-video md:aspect-auto md:h-full rounded-lg bg-cover bg-center"
+                                        style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCgsoVxa5Hu4EZljn5UOzNKPNws4-GHXWzjhTUYQg_lalvrSEMXAKkZt145AGNhx51_pNYvQLXBTqNkNYQGY_JIlQUTttvHmVf9nLmBifKt6pcNjUMEm6LnYduZly1jZMmeJZyGS42ZW2lFU4RssnmSLpaxxbHifGzPzRJwpz0KbgImNr1w8TsWOTXuAu9eE06gnmfOmxD6n5CU5K5TCsSVQYX0NpqgFgC8voB9OnJl1CMQCc3uCEmjmrENSNfz4mXOITtSVLbl6uU9');">
+                                        <div class="absolute inset-0 bg-black/50 flex items-center justify-center p-4">
+                                            <div class="text-center">
+                                                <div class="text-primary mb-2">
+                                                    <span class="material-symbols-outlined text-5xl">analytics</span>
+                                                </div>
+                                                <h2 class="text-2xl font-bold text-white">Ciencia de Datos</h2>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="flex-1 flex flex-col gap-4 justify-between">
+                                    <div>
+                                        <p class="text-sm text-text-light/70 dark:text-text-dark/70 mt-4">Aprende a
+                                            extraer, analizar y visualizar datos para tomar decisiones informadas.
+                                            Domina Python y sus librerías clave.</p>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-bold text-text-light dark:text-text-dark mb-2">Cursos Incluidos:
+                                            7</h4>
+                                        <div
+                                            class="flex items-center gap-2 mb-4 text-sm text-text-light/80 dark:text-text-dark/80">
+                                            <span class="material-symbols-outlined text-base">book</span>
+                                            <span>Introducción a Python</span>
+                                            <span class="material-symbols-outlined text-base">arrow_forward</span>
+                                            <span>Pandas para Análisis</span>
+                                            <span class="material-symbols-outlined text-base">arrow_forward</span>
+                                            <span>Machine Learning</span>
+                                        </div>
+                                        <h4 class="font-bold text-text-light dark:text-text-dark mb-2">Habilidades que
+                                            adquirirás:</h4>
+                                        <div class="flex flex-wrap gap-2">
+                                            <span
+                                                class="text-xs font-semibold text-blue-500 bg-blue-500/20 px-2 py-1 rounded-full">Python</span>
+                                            <span
+                                                class="text-xs font-semibold text-purple-500 bg-purple-500/20 px-2 py-1 rounded-full">Pandas</span>
+                                            <span
+                                                class="text-xs font-semibold text-green-500 bg-green-500/20 px-2 py-1 rounded-full">NumPy</span>
+                                            <span
+                                                class="text-xs font-semibold text-orange-500 bg-orange-500/20 px-2 py-1 rounded-full">Scikit-learn</span>
+                                        </div>
+                                    </div>
+                                    <button
+                                        class="mt-4 w-full flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary/20 text-text-light dark:text-text-dark text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary hover:text-background-dark transition-colors">Empezar
+                                        Ruta</button>
+                                </div>
+                            </div>
+                            <div
+                                class="flex flex-col md:flex-row gap-6 p-6 rounded-xl border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark overflow-hidden">
+                                <div class="flex-shrink-0 md:w-1/3">
+                                    <div class="relative w-full aspect-video md:aspect-auto md:h-full rounded-lg bg-cover bg-center"
+                                        style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDi4myrAjd1lt5X9BcKTLhy5V0A9KLmMQ_60ge1g8-UzlnRPxBA4SuY1M_dv9eDnrmSmpF9htMuxM50voB_H7VQ07rWXIzp3ih-N0FjM8wHNfhJgaruJ3qd2qvWxCtFxFZ7vmvIPMHrUbgT0hgCn8rqdhvcz3vQJ1k1OcAc_YwtKKpp3-eXXW-DuAYvCkeC0IXSf9vm5dIel5cOM0kOni6pFAMi-AnXsY2UzOTj6yXwr9Hm6AxBtqYrrBXYXCKyyQm2LaBRH_Fx6VgP');">
+                                        <div class="absolute inset-0 bg-black/50 flex items-center justify-center p-4">
+                                            <div class="text-center">
+                                                <div class="text-primary mb-2">
+                                                    <span
+                                                        class="material-symbols-outlined text-5xl">design_services</span>
+                                                </div>
+                                                <h2 class="text-2xl font-bold text-white">Diseño UI/UX</h2>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="flex-1 flex flex-col gap-4 justify-between">
+                                    <div>
+                                        <p class="text-sm text-text-light/70 dark:text-text-dark/70 mt-4">Crea productos
+                                            digitales intuitivos y atractivos. Aprende los principios del diseño,
+                                            investigación de usuarios y prototipado.</p>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-bold text-text-light dark:text-text-dark mb-2">Cursos Incluidos:
+                                            4</h4>
+                                        <div
+                                            class="flex items-center gap-2 mb-4 text-sm text-text-light/80 dark:text-text-dark/80">
+                                            <span class="material-symbols-outlined text-base">book</span>
+                                            <span>Fundamentos de UX</span>
+                                            <span class="material-symbols-outlined text-base">arrow_forward</span>
+                                            <span>Diseño de Interfaces</span>
+                                            <span class="material-symbols-outlined text-base">arrow_forward</span>
+                                            <span>Figma Avanzado</span>
+                                        </div>
+                                        <h4 class="font-bold text-text-light dark:text-text-dark mb-2">Habilidades que
+                                            adquirirás:</h4>
+                                        <div class="flex flex-wrap gap-2">
+                                            <span
+                                                class="text-xs font-semibold text-pink-500 bg-pink-500/20 px-2 py-1 rounded-full">Figma</span>
+                                            <span
+                                                class="text-xs font-semibold text-purple-500 bg-purple-500/20 px-2 py-1 rounded-full">UI
+                                                Design</span>
+                                            <span
+                                                class="text-xs font-semibold text-teal-500 bg-teal-500/20 px-2 py-1 rounded-full">UX
+                                                Research</span>
+                                            <span
+                                                class="text-xs font-semibold text-blue-500 bg-blue-500/20 px-2 py-1 rounded-full">Prototyping</span>
+                                        </div>
+                                    </div>
+                                    <button
+                                        class="mt-4 w-full flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary/20 text-text-light dark:text-text-dark text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary hover:text-background-dark transition-colors">Empezar
+                                        Ruta</button>
+                                </div>
+                            </div>
+                        </div>
+                    </main>
+                    <footer class="border-t border-border-light dark:border-border-dark mt-10 py-10 px-4">
+                        <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                            <div class="flex flex-col gap-4">
+                                <h4 class="font-bold text-text-light dark:text-text-dark">Escuela</h4>
+                                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary"
+                                    href="/nosotros">Sobre nosotros</a>
+                                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary"
+                                    href="/blog">Blog</a>
+                                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary"
+                                    href="/carreras">Carreras</a>
+                            </div>
+                            <div class="flex flex-col gap-4">
+                                <h4 class="font-bold text-text-light dark:text-text-dark">Cursos</h4>
+                                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary"
+                                    href="/curso">Desarrollo Web</a>
+                                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary"
+                                    href="/curso">Ciencia de Datos</a>
+                                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary"
+                                    href="/curso">Diseño UI/UX</a>
+                            </div>
+                            <div class="flex flex-col gap-4">
+                                <h4 class="font-bold text-text-light dark:text-text-dark">Comunidad</h4>
+                                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary"
+                                    href="/foro">Foros</a>
+                                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary"
+                                    href="/eventos">Eventos</a>
+                                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary"
+                                    href="/mentores">Mentores</a>
+                            </div>
+                            <div class="flex flex-col gap-4">
+                                <h4 class="font-bold text-text-light dark:text-text-dark">Legal</h4>
+                                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary"
+                                    href="/terminos">Términos de Servicio</a>
+                                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary"
+                                    href="/politicas">Política de Privacidad</a>
+                            </div>
+                        </div>
+                        <div
+                            class="mt-10 pt-8 border-t border-border-light dark:border-border-dark flex justify-between items-center">
+                            <p class="text-sm text-text-light/70 dark:text-text-dark/70">© 2024 Escuela de Programación.
+                                Todos los derechos reservados.</p>
+                        </div>
+                    </footer>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="../main.js"></script>
+</body>
+
+</html>

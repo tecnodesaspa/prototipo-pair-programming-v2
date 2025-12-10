@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>Catálogo de cursos</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&amp;display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#13ec5b",
+            "background-light": "#f6f8f6",
+            "background-dark": "#102216",
+            "text-light": "#0d1b12",
+            "text-dark": "#f6f8f6",
+            "card-light": "#ffffff",
+            "card-dark": "#182c1f",
+            "border-light": "#cfe7d7",
+            "border-dark": "#2a4b36"
+          },
+          fontFamily: {
+            "display": ["Lexend", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+  <style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-display">
+  <div class="relative flex min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+    <div class="layout-container flex h-full grow flex-col">
+      <div class="md:px-10 lg:px-20 xl:px-40 flex flex-1 justify-center">
+        <div class="layout-content-container flex flex-col flex-1">
+          <header
+            class="relative flex items-center justify-between whitespace-nowrap border-b border-solid border-border-light dark:border-border-dark px-4 md:px-10 py-3">
+            <div class="flex items-center gap-8">
+              <div class="flex items-center gap-4 text-text-light dark:text-text-dark">
+                <div class="size-6 text-primary">
+                  <svg fill="currentColor" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                    <g clip-path="url(#clip0_6_535)">
+                      <path clip-rule="evenodd"
+                        d="M47.2426 24L24 47.2426L0.757355 24L24 0.757355L47.2426 24ZM12.2426 21H35.7574L24 9.24264L12.2426 21Z"
+                        fill-rule="evenodd"></path>
+                    </g>
+                    <defs>
+                      <clippath id="clip0_6_535">
+                        <rect fill="white" height="48" width="48"></rect>
+                      </clippath>
+                    </defs>
+                  </svg>
+                </div>
+                <a href="/"
+                  class="text-text-light dark:text-text-dark text-lg font-bold leading-tight tracking-[-0.015em]">
+                  PairProgramming</a>
+              </div>
+            </div>
+            <nav id="navMenu" class="hidden lg:flex flex-1 justify-end gap-8">
+              <div class="flex items-center gap-9">
+                <a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal"
+                  href="/cursos">Cursos</a>
+                <a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal" href="/rutas">Rutas de
+                  Aprendizaje</a>
+                <a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal" href="/blog">Blog</a>
+                <a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal"
+                  href="/precios">Precios</a>
+              </div>
+              <div class="hidden lg:flex items-center gap-4">
+                <a href="/perfil" class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10"
+                  data-alt="User profile picture" style='background-image: url("../assets/imgs/no-profile.jpg");'>
+                </a>
+              </div>
+            </nav>
+            <div class="lg:hidden flex items-center gap-2">
+              <a href="/perfil" class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10"
+                data-alt="User profile picture" style='background-image: url("../assets/imgs/no-profile.jpg");'>
+              </a>
+              <button id="btnMenu" class="text-text-light dark:text-text-dark p-2">
+                <span class="material-symbols-outlined text-3xl">menu</span>
+              </button>
+            </div>
+          </header>
+          <main class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
+            <div class="flex flex-col lg:flex-row gap-8 lg:gap-12">
+              <!-- Sidebar -->
+              <aside class="w-full lg:w-1/4 xl:w-1/5 space-y-8">
+                <div>
+                  <p class="text-[#0d1b12] dark:text-white text-4xl font-black leading-tight tracking-[-0.033em] mb-6">
+                    Explora Nuestros Cursos</p>
+                  <label class="flex flex-col min-w-40 !h-12 w-full">
+                    <div class="flex w-full flex-1 items-stretch rounded-lg h-full">
+                      <div
+                        class="text-[#4c9a66] dark:text-primary/70 flex border border-primary/20 dark:border-primary/40 bg-background-light dark:bg-background-dark items-center justify-center pl-4 rounded-l-lg border-r-0">
+                        <span class="material-symbols-outlined">search</span>
+                      </div>
+                      <input
+                        class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#0d1b12] dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-primary/20 dark:border-primary/40 bg-background-light dark:bg-background-dark h-full placeholder:text-gray-500 dark:placeholder:text-gray-400 px-4 rounded-l-none border-l-0 pl-2 text-base font-normal leading-normal"
+                        placeholder="Busca tu próximo curso..." value="" />
+                    </div>
+                  </label>
+                </div>
+                <div>
+                  <h3
+                    class="text-[#0d1b12] dark:text-white tracking-light text-2xl font-bold leading-tight text-left pb-4">
+                    Categorías</h3>
+                  <div class="flex gap-2 flex-wrap">
+                    <button
+                      class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-primary/20 dark:bg-primary/30 text-[#0d1b12] dark:text-white px-4 hover:bg-primary/30 dark:hover:bg-primary/40">
+                      <p class="text-sm font-medium leading-normal">Frontend</p>
+                    </button>
+                    <button
+                      class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-primary/20 dark:bg-primary/30 text-[#0d1b12] dark:text-white px-4 hover:bg-primary/30 dark:hover:bg-primary/40">
+                      <p class="text-sm font-medium leading-normal">Backend</p>
+                    </button>
+                    <button
+                      class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-primary/20 dark:bg-primary/30 text-[#0d1b12] dark:text-white px-4 hover:bg-primary/30 dark:hover:bg-primary/40">
+                      <p class="text-sm font-medium leading-normal">Data Science</p>
+                    </button>
+                    <button
+                      class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-primary text-[#0d1b12] px-4">
+                      <p class="text-sm font-bold leading-normal">Mobile</p>
+                    </button>
+                    <button
+                      class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-primary/20 dark:bg-primary/30 text-[#0d1b12] dark:text-white px-4 hover:bg-primary/30 dark:hover:bg-primary/40">
+                      <p class="text-sm font-medium leading-normal">DevOps</p>
+                    </button>
+                    <button
+                      class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-primary/20 dark:bg-primary/30 text-[#0d1b12] dark:text-white px-4 hover:bg-primary/30 dark:hover:bg-primary/40">
+                      <p class="text-sm font-medium leading-normal">UI/UX</p>
+                    </button>
+                    <button
+                      class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-primary/20 dark:bg-primary/30 text-[#0d1b12] dark:text-white px-4 hover:bg-primary/30 dark:hover:bg-primary/40">
+                      <p class="text-sm font-medium leading-normal">Ciberseguridad</p>
+                    </button>
+                  </div>
+                </div>
+                <div>
+                  <h3
+                    class="text-[#0d1b12] dark:text-white tracking-light text-2xl font-bold leading-tight text-left pb-4 pt-5">
+                    Nivel</h3>
+                  <div class="flex flex-col gap-3">
+                    <label class="flex items-center gap-3 cursor-pointer">
+                      <input
+                        class="form-radio h-5 w-5 text-primary bg-primary/20 border-primary/30 focus:ring-primary/50"
+                        name="level" type="radio" />
+                      <span class="text-base text-gray-700 dark:text-gray-300">Básico</span>
+                    </label>
+                    <label class="flex items-center gap-3 cursor-pointer">
+                      <input checked=""
+                        class="form-radio h-5 w-5 text-primary bg-primary/20 border-primary/30 focus:ring-primary/50"
+                        name="level" type="radio" />
+                      <span class="text-base text-gray-700 dark:text-gray-300">Intermedio</span>
+                    </label>
+                    <label class="flex items-center gap-3 cursor-pointer">
+                      <input
+                        class="form-radio h-5 w-5 text-primary bg-primary/20 border-primary/30 focus:ring-primary/50"
+                        name="level" type="radio" />
+                      <span class="text-base text-gray-700 dark:text-gray-300">Avanzado</span>
+                    </label>
+                  </div>
+                </div>
+                <div>
+                  <h3
+                    class="text-[#0d1b12] dark:text-white tracking-light text-2xl font-bold leading-tight text-left pb-4 pt-5">
+                    Ordenar por</h3>
+                  <div class="relative">
+                    <select
+                      class="w-full appearance-none rounded-lg border border-primary/20 dark:border-primary/40 bg-background-light dark:bg-background-dark py-3 px-4 pr-10 text-base focus:outline-none focus:ring-2 focus:ring-primary/50">
+                      <option>Popularidad</option>
+                      <option>Más Nuevos</option>
+                      <option>Alfabéticamente (A-Z)</option>
+                    </select>
+                    <div
+                      class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-2 text-gray-700 dark:text-gray-300">
+                      <span class="material-symbols-outlined">expand_more</span>
+                    </div>
+                  </div>
+                </div>
+              </aside>
+              <!-- Courses Grid -->
+              <div class="w-full lg:w-3/4 xl:w-4/5">
+                <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
+                  <!-- Course Card 1 -->
+                  <div
+                    class="flex flex-col rounded-xl overflow-hidden bg-white dark:bg-background-dark/50 border border-primary/10 dark:border-primary/20 shadow-sm hover:shadow-lg hover:border-primary/20 dark:hover:border-primary/30 transition-shadow duration-300">
+                    <div class="w-full h-40 bg-cover bg-center" data-alt="Abstract gradient for a course thumbnail"
+                      style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAcjMKSEqB9257vDRWd00rvlH2MxLGLjH80hSx1DEa1jUIXyK9-R7XjZ0F-JqnqvEssuygeSEwuf4jhN9ATZ4d-laJDUZQ7SWm27zh6lLzMyZxiXGkD7o65bouDobz8mhxCsaMJ3r1nEgvtke-dRTBRX7-NXzCoqqgKhjDUN_EVtxwBnKDtEm3jW6v3KLIpztZwTOZvAbULBOLpvwnDyD-IzqkXJgLfrDt_kR5jFEaZvvxuVTwaHGzXO_oIpi_mhCr6yG03_lWPy7o0');">
+                    </div>
+                    <div class="p-5 flex flex-col flex-grow">
+                      <h4 class="text-lg font-bold text-[#0d1b12] dark:text-white leading-tight mb-2">Introducción a
+                        JavaScript Moderno</h4>
+                      <p class="text-sm text-gray-600 dark:text-gray-400 mb-4 flex-grow">Aprende los fundamentos de ES6+
+                        desde cero y crea aplicaciones interactivas.</p>
+                      <div class="flex items-center gap-3 mb-4">
+                        <div class="size-8 rounded-full bg-cover bg-center"
+                          data-alt="Instructor's profile picture, Ana García"
+                          style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuADOER45zy8C3bq2wwBYW7kYEYk6g_V9qxnOsrCdGRrER0QH8A7HoWna3HI2DHu_MyT7ztu4x6UpsWzljBrx8ZBWAel8dwqADkZzF8srJBBiPphqibD9v-77GVBy53g51CpyhAXeCyRybRoGjuaPdva_6KrIkj9ADKUF9rdN6MG18OrVYvvsCJhI4tO5wl0U-W8ssBjIRgHE9F7UhNx0-V2pIQfrNWke_jSKzm6re9_-BIhUMYiK27BT9aJ_x1w5WItFU5XPRv5B3Gf');">
+                        </div>
+                        <span class="text-sm font-medium text-gray-700 dark:text-gray-300">Por Ana García</span>
+                      </div>
+                      <div class="w-full bg-primary/20 rounded-full h-2">
+                        <div class="bg-primary h-2 rounded-full" style="width: 75%"></div>
+                      </div>
+                      <p class="text-xs text-right mt-1 text-gray-500 dark:text-gray-400">75% completado</p>
+                    </div>
+                  </div>
+                  <!-- Course Card 2 -->
+                  <div
+                    class="flex flex-col rounded-xl overflow-hidden bg-white dark:bg-background-dark/50 border border-primary/10 dark:border-primary/20 shadow-sm hover:shadow-lg hover:border-primary/20 dark:hover:border-primary/30 transition-shadow duration-300">
+                    <div class="w-full h-40 bg-cover bg-center" data-alt="Abstract code on a screen"
+                      style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBORbNQk4IEAoLroyQvY3oIq_Hcc7IhrNgJ1jNJLOIaii6qf79ZUUHZ-93vzvGBTlSfYDiJK5Y-tywZRw9hhzAbRr8YgkAVr9Eech0mprKfl5S5y8Vm5vKVZlk8GUM-x0RvWD8gF2reWyDd0-HR5TUkLrMYXrmJLh0DKeTD0oWJ83_un7V2d4kSjA6_kEi1hYa03Mko6US9XuQ32hGT5ojg6OmUZfgBMMiRrdzkw1wEv0sEMVEYYTjEhH1uBIzs18L3PS-t0ycQNGsP');">
+                    </div>
+                    <div class="p-5 flex flex-col flex-grow">
+                      <h4 class="text-lg font-bold text-[#0d1b12] dark:text-white leading-tight mb-2">React: De Cero a
+                        Experto</h4>
+                      <p class="text-sm text-gray-600 dark:text-gray-400 mb-4 flex-grow">Domina la librería más popular
+                        para
+                        crear interfaces de usuario dinámicas y eficientes.</p>
+                      <div class="flex items-center gap-3 mb-4">
+                        <div class="size-8 rounded-full bg-cover bg-center"
+                          data-alt="Instructor's profile picture, Carlos Ruiz"
+                          style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCuri5B_E1ukLxnfvgKNyxQO60qPx55IMX1_ecQxxydX9coCvcZZKPmsTb6i-HkjtGdmr1EfZWEywUsmTzEosjJkpOl90Oc1Nxje4yGtOO4LSQWKPZaCse8XwbzwEC2vsDoYD5aOkh-KtZx3Ha-bKT8yQEQHAh4FFLt-XJ3lhrvLX0p6RNePdciZf_Sp6DF7dzSwOFVj0awrAGu_NLVMPeq8imT_oVt2FnPfQxwlkTH38gwCQoIyBN_FLUE973wT11-1jS_c3Z_Wx2m');">
+                        </div>
+                        <span class="text-sm font-medium text-gray-700 dark:text-gray-300">Por Carlos Ruiz</span>
+                      </div>
+                      <button
+                        class="mt-auto w-full text-center rounded-lg bg-primary py-2 px-4 font-bold text-[#0d1b12] hover:opacity-90 transition-opacity">
+                        Empezar curso
+                      </button>
+                    </div>
+                  </div>
+                  <!-- Course Card 3 -->
+                  <div
+                    class="flex flex-col rounded-xl overflow-hidden bg-white dark:bg-background-dark/50 border border-primary/10 dark:border-primary/20 shadow-sm hover:shadow-lg hover:border-primary/20 dark:hover:border-primary/30 transition-shadow duration-300">
+                    <div class="w-full h-40 bg-cover bg-center" data-alt="Python code editor"
+                      style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCk7M-SJIbHmT_yrqZAuku2xLuJB0Xax_SNuShLXpnCzjW5DllNL_7bg6Tf8FDTT2CWtSwACTcO25fr4YOnWYh211CXNAPL1Crwx-eKj9W3xnFut7Vns7bZXwLkUTGC-cOEkwo86bD9XxqGWSTJSxZgqvBBEI4-hMVG_QmrhuRSC4EaokHQhdQ6GnYkdvkmBoDCCkqRSxz1Vo6DwY7JcZTZwfViysiXRLIxjdZLm0CU3NXD_lk8lgc5-07IUKkn-GJ2QJUh3u0SU7DI');">
+                    </div>
+                    <div class="p-5 flex flex-col flex-grow">
+                      <h4 class="text-lg font-bold text-[#0d1b12] dark:text-white leading-tight mb-2">Backend con
+                        Node.js y
+                        Express</h4>
+                      <p class="text-sm text-gray-600 dark:text-gray-400 mb-4 flex-grow">Construye APIs RESTful robustas
+                        y
+                        escalables con el ecosistema de Node.js.</p>
+                      <div class="flex items-center gap-3 mb-4">
+                        <div class="size-8 rounded-full bg-cover bg-center"
+                          data-alt="Instructor's profile picture, Sofia Vega"
+                          style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA2S2i8cjUmSeVWByKJMVHSYsXwDui4Tb-WGrTYFMgj1hQ_tgsPvEJRymItavZiB04uuAGXKlA_5ruD17-Bqy3LqbLmrAl5_TMY-7K4_BVbtx3Qg3TlD5ac4Q21NpxFWt4zsjx_pILryvyOLN4maOHE2PiauKhFnDbp_NHa_f0i22Sau3-K-dieqmJJE_Eyy06C6jIMIkGd-TSvtlVwNYrSrxiBKaljZ6oxQTPrsA2C2qVnhhh_h5LGxax8NTehB0h98xSuxE1qjNyc');">
+                        </div>
+                        <span class="text-sm font-medium text-gray-700 dark:text-gray-300">Por Sofia Vega</span>
+                      </div>
+                      <div class="w-full bg-primary/20 rounded-full h-2">
+                        <div class="bg-primary h-2 rounded-full" style="width: 15%"></div>
+                      </div>
+                      <p class="text-xs text-right mt-1 text-gray-500 dark:text-gray-400">15% completado</p>
+                    </div>
+                  </div>
+                  <!-- Course Card 4 -->
+                  <div
+                    class="flex flex-col rounded-xl overflow-hidden bg-white dark:bg-background-dark/50 border border-primary/10 dark:border-primary/20 shadow-sm hover:shadow-lg hover:border-primary/20 dark:hover:border-primary/30 transition-shadow duration-300">
+                    <div class="w-full h-40 bg-cover bg-center" data-alt="Data visualization charts and graphs"
+                      style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBjhBaZMBcgnqjleybCArkiNQIKg33gewTB5mHXu7QEgiRjab5lVk2iyZoMMFw6CXLM4dyh-KtEfhSL6HHEXGefp3azLMwWj3akbNTl-C8xrfm1FMKNWpEbIC7UvlRTQxs_xBJbK1j9jPCaCotXngYnBX-AZ7WwI-58lauHTYZq274QbWRleaDc-i6Iwog2k1SC0DsOIIJm7olZ8Rm3fknQFH6sC7zooOP9d5Ps5sw8OA_tGNAm3_a4qfMfRulMGjl_ml0sf_9L64rv');">
+                    </div>
+                    <div class="p-5 flex flex-col flex-grow">
+                      <h4 class="text-lg font-bold text-[#0d1b12] dark:text-white leading-tight mb-2">Data Science con
+                        Python</h4>
+                      <p class="text-sm text-gray-600 dark:text-gray-400 mb-4 flex-grow">Aprende a analizar datos y
+                        crear
+                        modelos de Machine Learning con Pandas y Scikit-learn.</p>
+                      <div class="flex items-center gap-3 mb-4">
+                        <div class="size-8 rounded-full bg-cover bg-center"
+                          data-alt="Instructor's profile picture, David Chen"
+                          style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDjtlQmikmm-B_27r5tQkq7jlDvfmBCze0tt6s1X0KFEiN-yUjh1ckAEC8WndHkPgjyMus8oyOnX_KbYkE9RcVQCEycVvbUk3dXRHwH9Liz-J1l-vxV_7iw86qxtiKI44pEzhhR8OQ88eOlULc3zETE-QMEw51hfto6cZKOJwUKm_6uHwXuO36iR1ISTuS2ePexfJfPa8Q9X1oqeQxvFn-eB43HG2lwVIRB53mBl4L0UtqHIUskK4sVyRFTjiWT1OPN4qPEprIiFFjp');">
+                        </div>
+                        <span class="text-sm font-medium text-gray-700 dark:text-gray-300">Por David Chen</span>
+                      </div>
+                      <button
+                        class="mt-auto w-full text-center rounded-lg bg-primary py-2 px-4 font-bold text-[#0d1b12] hover:opacity-90 transition-opacity">
+                        Empezar curso
+                      </button>
+                    </div>
+                  </div>
+                  <!-- Course Card 5 -->
+                  <div
+                    class="flex flex-col rounded-xl overflow-hidden bg-white dark:bg-background-dark/50 border border-primary/10 dark:border-primary/20 shadow-sm hover:shadow-lg hover:border-primary/20 dark:hover:border-primary/30 transition-shadow duration-300">
+                    <div class="w-full h-40 bg-cover bg-center" data-alt="Mobile app design mockups"
+                      style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBjQs_b4XJzBS460FNlPPqYAZ9qLHZT1KbFndLLElGn6D_JTEg6mr9g6dVvXcqQMz9NNqjdIiRyYIcw6OMMAw3HaEd_3V-t2wAQYnh6baNXpBrdSuksxaIXchByn-qCMuPiD89Yr5gfJL3-keKdUBn5DU157coF9Yp6_IJw0XIpoM3V9cikMBWU-tCyFDg-shcXcbBcoiINjHmVIGIjI2AgyUNCiDn5e2KBW37rpw0jvg6e6been5VKn38mF_E_pEoftf5lQwjVVl7w');">
+                    </div>
+                    <div class="p-5 flex flex-col flex-grow">
+                      <h4 class="text-lg font-bold text-[#0d1b12] dark:text-white leading-tight mb-2">Desarrollo de Apps
+                        con
+                        Flutter</h4>
+                      <p class="text-sm text-gray-600 dark:text-gray-400 mb-4 flex-grow">Crea aplicaciones nativas para
+                        iOS
+                        y Android desde una única base de código.</p>
+                      <div class="flex items-center gap-3 mb-4">
+                        <div class="size-8 rounded-full bg-cover bg-center"
+                          data-alt="Instructor's profile picture, Laura Montes"
+                          style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBULWMR4qaQlzgUP3io1EMmlW3RXy5Sfrq3uVnAdO05a1s-KqNrcfdO48e2I9Byi4tZcfc9K4PDBtRlfFIEwd2b05LFsPWvC4KDghh1Rl3he-ZeJh99Qq8LwKOs3-9r3BEFEoxYnNnakUm1w4HaBiSd-nyq1MDrQdumkQEH7UrOkflHkQGwAm7R4v_v8ojfq0tSO23_RcXtll4Exk9Ni162_DNH8W8aAP9ae6Y5YP4-94T7kPO4zjiwKJsyMdEXwnpmnOi0-vqY1Y6-');">
+                        </div>
+                        <span class="text-sm font-medium text-gray-700 dark:text-gray-300">Por Laura Montes</span>
+                      </div>
+                      <button
+                        class="mt-auto w-full text-center rounded-lg bg-primary py-2 px-4 font-bold text-[#0d1b12] hover:opacity-90 transition-opacity">
+                        Empezar curso
+                      </button>
+                    </div>
+                  </div>
+                  <!-- Course Card 6 -->
+                  <div
+                    class="flex flex-col rounded-xl overflow-hidden bg-white dark:bg-background-dark/50 border border-primary/10 dark:border-primary/20 shadow-sm hover:shadow-lg hover:border-primary/20 dark:hover:border-primary/30 transition-shadow duration-300">
+                    <div class="w-full h-40 bg-cover bg-center" data-alt="Docker containers illustration"
+                      style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBU7AIz4uQbkOgznKKd6eo-UjXWGTHzRJopSiXF6FQEbE1AgLKtPkN5-6rP6-6Vn0crHNWI0uQp-sdPA0T3ytiZCcVA5Q7D2cNExRSx7JNrfcS5iaj3wF-I6GWmjqqXsYtxtQnNJGlcmS8lMaOvt8pyKPYQAiMBFzLkedqU1kC-uk3CMCC5iGoxi1MGtEqujHzvjp6KcZKfiLLElMM2pn14p5XQAVkpIYX-a_P_kf3K_S5Mkj08zcmOmSG0ET2LowubyvOmYys-gp7R');">
+                    </div>
+                    <div class="p-5 flex flex-col flex-grow">
+                      <h4 class="text-lg font-bold text-[#0d1b12] dark:text-white leading-tight mb-2">Fundamentos de
+                        DevOps
+                        con Docker</h4>
+                      <p class="text-sm text-gray-600 dark:text-gray-400 mb-4 flex-grow">Aprende a contenedorizar tus
+                        aplicaciones y optimizar tus flujos de despliegue.</p>
+                      <div class="flex items-center gap-3 mb-4">
+                        <div class="size-8 rounded-full bg-cover bg-center"
+                          data-alt="Instructor's profile picture, Marco Diaz"
+                          style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAeJBV53nf8iHFCjnYiV051s9XtygEstfEQP2pVvhROnHcWfDdrS344aTYgnCo10Mjq4cRV77ndoK8pJwuLzZB-XfkFW0sku_2hYI5r_jEkUr6janD-YvDDmXH-ccUtA46naJ5VcNGv764qC0qFilSxJWVcDH7guOgHpnWy0nGXAz-H7BsEask_E7LIXQfxUi3FQQ8IaeaJrQV_uewRO4h_jlItfkKX6n2XcAN8Ru_KnpBKrE0-_wsLPOG9EuKroocKKjmCC-eCr5Zq');">
+                        </div>
+                        <span class="text-sm font-medium text-gray-700 dark:text-gray-300">Por Marco Diaz</span>
+                      </div>
+                      <div class="w-full bg-primary/20 rounded-full h-2">
+                        <div class="bg-primary h-2 rounded-full" style="width: 100%"></div>
+                      </div>
+                      <p class="text-xs text-right mt-1 text-gray-500 dark:text-gray-400">100% completado</p>
+                    </div>
+                  </div>
+                </div>
+                <!-- Pagination -->
+                <div class="mt-12 flex justify-center items-center gap-2">
+                  <button
+                    class="flex items-center justify-center size-10 rounded-lg text-gray-600 dark:text-gray-300 hover:bg-primary/20 dark:hover:bg-primary/30">
+                    <span class="material-symbols-outlined text-2xl">chevron_left</span>
+                  </button>
+                  <button
+                    class="flex items-center justify-center size-10 rounded-lg font-bold bg-primary text-[#0d1b12]">1</button>
+                  <button
+                    class="flex items-center justify-center size-10 rounded-lg font-medium text-gray-600 dark:text-gray-300 hover:bg-primary/20 dark:hover:bg-primary/30">2</button>
+                  <button
+                    class="flex items-center justify-center size-10 rounded-lg font-medium text-gray-600 dark:text-gray-300 hover:bg-primary/20 dark:hover:bg-primary/30">3</button>
+                  <span class="text-gray-500 dark:text-gray-400">...</span>
+                  <button
+                    class="flex items-center justify-center size-10 rounded-lg font-medium text-gray-600 dark:text-gray-300 hover:bg-primary/20 dark:hover:bg-primary/30">10</button>
+                  <button
+                    class="flex items-center justify-center size-10 rounded-lg text-gray-600 dark:text-gray-300 hover:bg-primary/20 dark:hover:bg-primary/30">
+                    <span class="material-symbols-outlined text-2xl">chevron_right</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </main>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="../main.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>Políticas de Privacidad - Escuela de Programación</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&amp;display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#13ec5b",
+            "background-light": "#f6f8f6",
+            "background-dark": "#102216",
+            "text-light": "#0d1b12",
+            "text-dark": "#f6f8f6",
+            "card-light": "#ffffff",
+            "card-dark": "#182c1f",
+            "border-light": "#cfe7d7",
+            "border-dark": "#2a4b36"
+          },
+          fontFamily: {
+            "display": ["Lexend", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+  <style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-display">
+  <div class="relative flex min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+    <div class="layout-container flex h-full grow flex-col">
+      <div class="md:px-10 lg:px-20 xl:px-40 flex flex-1 justify-center">
+        <div class="layout-content-container flex flex-col flex-1">
+          <header
+            class="relative flex items-center justify-between whitespace-nowrap border-b border-solid border-border-light dark:border-border-dark px-4 md:px-10 py-3">
+            <div class="flex items-center gap-8">
+              <div class="flex items-center gap-4 text-text-light dark:text-text-dark">
+                <div class="size-6 text-primary">
+                  <svg fill="currentColor" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                    <g clip-path="url(#clip0_6_535)">
+                      <path clip-rule="evenodd"
+                        d="M47.2426 24L24 47.2426L0.757355 24L24 0.757355L47.2426 24ZM12.2426 21H35.7574L24 9.24264L12.2426 21Z"
+                        fill-rule="evenodd"></path>
+                    </g>
+                    <defs>
+                      <clippath id="clip0_6_535">
+                        <rect fill="white" height="48" width="48"></rect>
+                      </clippath>
+                    </defs>
+                  </svg>
+                </div>
+                <a href="/"
+                  class="text-text-light dark:text-text-dark text-lg font-bold leading-tight tracking-[-0.015em]">
+                  PairProgramming</a>
+              </div>
+            </div>
+            <nav id="navMenu" class="hidden lg:flex flex-1 justify-end gap-8">
+              <div class="flex items-center gap-9">
+                <a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal"
+                  href="/cursos">Cursos</a>
+                <a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal" href="/rutas">Rutas de
+                  Aprendizaje</a>
+                <a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal" href="/blog">Blog</a>
+                <a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal"
+                  href="/precios">Precios</a>
+              </div>
+              <div class="hidden lg:flex items-center gap-4">
+                <a href="/perfil" class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10"
+                  data-alt="User profile picture" style='background-image: url("../assets/imgs/no-profile.jpg");'>
+                </a>
+              </div>
+            </nav>
+            <div class="lg:hidden flex items-center gap-2">
+              <a href="/perfil" class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10"
+                data-alt="User profile picture" style='background-image: url("../assets/imgs/no-profile.jpg");'>
+              </a>
+              <button id="btnMenu" class="text-text-light dark:text-text-dark p-2">
+                <span class="material-symbols-outlined text-3xl">menu</span>
+              </button>
+            </div>
+          </header>
+          <!-- Main Content -->
+          <main class="flex-grow container mx-auto px-4 py-12 md:py-20">
+            <div class="flex flex-col lg:flex-row gap-12 xl:gap-16">
+              <!-- Sticky Navigation -->
+              <aside class="w-full lg:w-64 xl:w-72 lg:sticky lg:top-28 self-start">
+                <nav class="flex flex-col gap-2">
+                  <h3 class="px-4 text-sm font-bold uppercase tracking-wider text-gray-500 dark:text-gray-400">En esta
+                    página</h3>
+                  <a class="px-4 py-2 rounded-lg text-sm font-medium hover:bg-primary/20 dark:hover:bg-primary/30 transition-colors"
+                    href="#introduccion">Introducción</a>
+                  <a class="px-4 py-2 rounded-lg text-sm font-medium hover:bg-primary/20 dark:hover:bg-primary/30 transition-colors"
+                    href="#informacion-recopilada">Información que Recopilamos</a>
+                  <a class="px-4 py-2 rounded-lg text-sm font-medium hover:bg-primary/20 dark:hover:bg-primary/30 transition-colors"
+                    href="#uso-informacion">Uso de Tu Información</a>
+                  <a class="px-4 py-2 rounded-lg text-sm font-medium hover:bg-primary/20 dark:hover:bg-primary/30 transition-colors"
+                    href="#cookies">Cookies y Tecnologías</a>
+                  <a class="px-4 py-2 rounded-lg text-sm font-medium hover:bg-primary/20 dark:hover:bg-primary/30 transition-colors"
+                    href="#derechos">Tus Derechos</a>
+                  <a class="px-4 py-2 rounded-lg text-sm font-medium hover:bg-primary/20 dark:hover:bg-primary/30 transition-colors"
+                    href="#contacto">Contacto</a>
+                </nav>
+              </aside>
+              <!-- Policy Content -->
+              <div class="flex-1 max-w-3xl prose prose-neutral dark:prose-invert">
+                <!-- PageHeading -->
+                <div class="flex flex-wrap justify-between gap-3 border-b border-primary/20 pb-6 mb-8">
+                  <div class="flex flex-col gap-3">
+                    <h1
+                      class="text-4xl md:text-5xl font-black leading-tight tracking-[-0.033em] text-[#0d1b12] dark:text-white">
+                      Políticas de Privacidad</h1>
+                    <p class="text-primary text-base font-normal leading-normal">Última actualización: 24 de Octubre de
+                      2023</p>
+                  </div>
+                </div>
+                <!-- Content Section -->
+                <div class="space-y-10 text-base font-normal leading-relaxed text-gray-800 dark:text-gray-300">
+                  <section id="introduccion">
+                    <p>
+                      Bienvenido a nuestra escuela de programación. Tu privacidad es de suma importancia para nosotros.
+                      Esta Política de Privacidad describe cómo recopilamos, utilizamos, procesamos y divulgamos tu
+                      información, incluida la información personal, en conjunto con tu acceso y uso de nuestra
+                      plataforma.
+                    </p>
+                  </section>
+                  <section id="informacion-recopilada">
+                    <h2
+                      class="text-2xl font-bold leading-tight tracking-[-0.015em] text-[#0d1b12] dark:text-white mb-4">
+                      1. Información que Recopilamos</h2>
+                    <p>
+                      Recopilamos tres categorías generales de información. Cuando utilizas la plataforma, recopilamos
+                      información que nos proporcionas directamente y datos que se recopilan de forma automática sobre
+                      tu uso.
+                    </p>
+                    <ul class="list-disc pl-5 mt-4 space-y-2">
+                      <li><strong>Datos que proporcionas directamente:</strong> Nombre, dirección de correo electrónico,
+                        información de pago, y cualquier otro dato que nos facilites al crear tu cuenta o comunicarte
+                        con nosotros.</li>
+                      <li><strong>Datos recopilados automáticamente:</strong> Dirección IP, tipo de navegador, sistema
+                        operativo, información sobre tu actividad en la plataforma como los cursos que visitas, tu
+                        progreso y el tiempo que pasas en cada lelección.</li>
+                    </ul>
+                  </section>
+                  <section id="uso-informacion">
+                    <h2
+                      class="text-2xl font-bold leading-tight tracking-[-0.015em] text-[#0d1b12] dark:text-white mb-4">
+                      2. Cómo Usamos Tu Información</h2>
+                    <p>
+                      Utilizamos, almacenamos y procesamos información, incluida la información personal, sobre ti para
+                      proporcionar, comprender, mejorar y desarrollar la plataforma, crear y mantener un entorno de
+                      confianza y seguridad, y cumplir con nuestras obligaciones legales. Específicamente, usamos tus
+                      datos para:
+                    </p>
+                    <ul class="list-disc pl-5 mt-4 space-y-2">
+                      <li>Personalizar tu experiencia de aprendizaje.</li>
+                      <li>Procesar transacciones y enviar avisos sobre tus compras.</li>
+                      <li>Ofrecerte soporte al cliente.</li>
+                      <li>Comunicarnos contigo sobre productos, servicios, ofertas y eventos.</li>
+                      <li>Detectar y prevenir el fraude, el spam, el abuso, los incidentes de seguridad y otras
+                        actividades perjudiciales.</li>
+                    </ul>
+                  </section>
+                  <section id="cookies">
+                    <h2
+                      class="text-2xl font-bold leading-tight tracking-[-0.015em] text-[#0d1b12] dark:text-white mb-4">
+                      3. Cookies y Tecnologías Similares</h2>
+                    <p>
+                      Utilizamos cookies y otras tecnologías de seguimiento similares para proporcionar y mejorar
+                      nuestros servicios. Las cookies son pequeños archivos de texto que se almacenan en tu dispositivo.
+                      Puedes gestionar tus preferencias de cookies a través de la configuración de tu navegador.
+                    </p>
+                    <div class="mt-4 p-4 rounded-xl bg-primary/20 dark:bg-primary/30 border border-primary/30">
+                      <details>
+                        <summary class="font-bold cursor-pointer flex items-center justify-between">
+                          <span>Tipos de Cookies que Utilizamos</span>
+                          <span
+                            class="material-symbols-outlined transition-transform transform group-open:rotate-180">expand_more</span>
+                        </summary>
+                        <div class="mt-3 text-sm space-y-2">
+                          <p><strong>- Esenciales:</strong> Necesarias para el funcionamiento básico del sitio, como
+                            iniciar sesión de forma segura.</p>
+                          <p><strong>- Rendimiento:</strong> Nos ayudan a entender cómo interactúas con la plataforma
+                            para mejorar su rendimiento.</p>
+                          <p><strong>- Marketing:</strong> Utilizadas para mostrarte anuncios relevantes para ti en
+                            otras plataformas.</p>
+                        </div>
+                      </details>
+                    </div>
+                  </section>
+                  <section id="derechos">
+                    <h2
+                      class="text-2xl font-bold leading-tight tracking-[-0.015em] text-[#0d1b12] dark:text-white mb-4">
+                      4. Tus Derechos sobre Tus Datos</h2>
+                    <p>
+                      Respetamos tus derechos sobre tus datos personales. Tienes derecho a acceder, rectificar, cancelar
+                      y oponerte al tratamiento de tus datos personales (derechos ARCO). Para ejercer estos derechos,
+                      puedes contactarnos a través de los canales proporcionados en la sección de contacto.
+                    </p>
+                    <div
+                      class="mt-4 p-6 rounded-xl bg-background-light dark:bg-background-dark border border-gray-200 dark:border-gray-700 flex items-start gap-4">
+                      <span class="material-symbols-outlined text-primary text-2xl mt-1">info</span>
+                      <p class="text-sm">Puedes gestionar la información de tu perfil y las preferencias de comunicación
+                        directamente desde la configuración de tu cuenta en cualquier momento.</p>
+                    </div>
+                  </section>
+                  <section id="contacto">
+                    <h2
+                      class="text-2xl font-bold leading-tight tracking-[-0.015em] text-[#0d1b12] dark:text-white mb-4">
+                      5. Contacto</h2>
+                    <p>
+                      Si tienes alguna pregunta o inquietud sobre esta Política de Privacidad o nuestras prácticas de
+                      manejo de datos, no dudes en ponerte en contacto con nosotros. Puedes enviarnos un correo
+                      electrónico a <a class="font-semibold text-primary hover:underline"
+                        href="mailto:privacidad@escuela.dev">privacidad@escuela.dev</a>.
+                    </p>
+                  </section>
+                </div>
+              </div>
+            </div>
+          </main>
+          <!-- Footer -->
+          <footer class="border-t border-border-light dark:border-border-dark mt-10 py-10 px-4">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+              <div class="flex flex-col gap-4">
+                <h4 class="font-bold text-text-light dark:text-text-dark">Escuela</h4>
+                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary" href="/nosotros">Sobre
+                  nosotros</a>
+                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary" href="/blog">Blog</a>
+                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary"
+                  href="/carreras">Carreras</a>
+              </div>
+              <div class="flex flex-col gap-4">
+                <h4 class="font-bold text-text-light dark:text-text-dark">Cursos</h4>
+                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary" href="/curso">Desarrollo
+                  Web</a>
+                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary" href="/curso">Ciencia de
+                  Datos</a>
+                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary" href="/curso">Diseño
+                  UI/UX</a>
+              </div>
+              <div class="flex flex-col gap-4">
+                <h4 class="font-bold text-text-light dark:text-text-dark">Comunidad</h4>
+                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary" href="/foro">Foros</a>
+                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary"
+                  href="/eventos">Eventos</a>
+                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary"
+                  href="/mentores">Mentores</a>
+              </div>
+              <div class="flex flex-col gap-4">
+                <h4 class="font-bold text-text-light dark:text-text-dark">Legal</h4>
+                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary"
+                  href="/terminos">Términos de Servicio</a>
+                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary"
+                  href="/politicas">Política de Privacidad</a>
+              </div>
+            </div>
+            <div
+              class="mt-10 pt-8 border-t border-border-light dark:border-border-dark flex justify-between items-center">
+              <p class="text-sm text-text-light/70 dark:text-text-dark/70">© 2024 Escuela de Programación.
+                Todos los derechos reservados.</p>
+            </div>
+          </footer>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="../main.js"></script>
+</body>
+
+</html>

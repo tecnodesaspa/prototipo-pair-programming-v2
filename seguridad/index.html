@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html class="light" lang="es">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>Seguridad</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <style>
+    .material-symbols-outlined {
+      font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+    }
+  </style>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#13ec5b",
+            "background-light": "#f6f8f6",
+            "background-dark": "#102216",
+          },
+          fontFamily: {
+            "display": ["Lexend", "sans-serif"]
+          },
+          borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+        },
+      },
+    }
+  </script>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-display text-[#0d1b12] dark:text-gray-200">
+  <div class="relative flex h-screen w-full flex-col group/design-root overflow-x-hidden">
+    <!-- Mobile Header -->
+    <header class="md:hidden flex items-center justify-between p-4 border-b border-gray-200 dark:border-gray-800">
+      <h1 class="text-lg font-bold">Seguridad</h1>
+      <button id="btnMenuMobile" class="text-[#0d1b12] dark:text-gray-200 p-2">
+        <span class="material-symbols-outlined text-3xl">menu</span>
+      </button>
+    </header>
+    
+    <div class="flex flex-grow overflow-hidden">
+      <!-- Overlay for mobile -->
+      <div id="sidebarOverlay" class="hidden fixed inset-0 bg-black/50 z-40 md:hidden"></div>
+      
+      <!-- Side Navigation -->
+      <aside id="sidebar" class="w-64 flex-shrink-0 p-4 border-r border-gray-200 dark:border-gray-800 overflow-y-auto bg-background-light dark:bg-background-dark fixed md:static h-screen md:h-full z-50 -left-64 md:left-0 transition-all duration-300 top-0 md:top-auto">
+        <div class="flex h-full min-h-[700px] flex-col justify-between">
+          <div class="flex flex-col gap-4">
+            <div class="flex gap-3 items-center">
+              <div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10"
+                data-alt="User avatar image"
+                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuACiQfkVTDDwxTGkXQllROQhlyVzPPyRLYK1yl4daH10fBlj53oN8QjZTrzoZxOogldAtpc5p1NjcyVwG-mi8dGmdjhd-TFABGZQqmrrOQPgDS0KaHAb48gPzYlKN9lSSHtLa76IHZEbFtDQkYD64UUH1NKfaqsYKCpKuhDjv4HSZcTbAlyst_ho2RMPfK0SX-y0isZMPn-yeaX_InOn_-oRXXIWI27kGkyX6bxVveFcIG5e7xW5lNGcN-bAXtnPOAzk9AJydUqa1ln");'>
+              </div>
+              <div class="flex flex-col">
+                <h1 class="text-[#0d1b12] dark:text-gray-100 text-base font-medium leading-normal">Alex Morgan</h1>
+                <p class="text-primary/80 dark:text-primary/70 text-sm font-normal leading-normal">Plan Expert+</p>
+              </div>
+            </div>
+            <div class="flex flex-col gap-2 mt-4">
+               <a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-gray-200/50 dark:hover:bg-gray-800/50"
+                href="/">
+                <span class="material-symbols-outlined text-[#0d1b12] dark:text-gray-300">home</span>
+                <p class="text-[#0d1b12] dark:text-gray-300 text-sm font-medium leading-normal">Inicio</p>
+              </a>
+              <a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-gray-200/50 dark:hover:bg-gray-800/50"
+                href="/aprendizaje">
+                <span class="material-symbols-outlined text-[#0d1b12] dark:text-gray-300">school</span>
+                <p class="text-[#0d1b12] dark:text-gray-300 text-sm font-medium leading-normal">Mi aprendizaje</p>
+              </a>
+              <a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-gray-200/50 dark:hover:bg-gray-800/50"
+                href="/perfil">
+                <span class="material-symbols-outlined text-[#0d1b12] dark:text-gray-300">person</span>
+                <p class="text-[#0d1b12] dark:text-gray-100 text-sm font-medium leading-normal">Información Personal</p>
+              </a>
+              <a class="flex items-center gap-3 px-3 py-2 rounded-lg bg-primary/20 text-primary dark:bg-primary/30"
+                href="/seguridad">
+                <span class="material-symbols-outlined text-[#0d1b12] dark:text-gray-100">shield</span>
+                <p class="text-[#0d1b12] dark:text-gray-100 text-sm font-medium leading-normal">Seguridad</p>
+              </a>
+              <a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-gray-200/50 dark:hover:bg-gray-800/50"
+                href="/planes">
+                <span class="material-symbols-outlined text-[#0d1b12] dark:text-gray-300">credit_card</span>
+                <p class="text-[#0d1b12] dark:text-gray-300 text-sm font-medium leading-normal">Planes y Facturación</p>
+              </a>
+              <a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-gray-200/50 dark:hover:bg-gray-800/50"
+                href="/notificaciones">
+                <span class="material-symbols-outlined text-[#0d1b12] dark:text-gray-300">notifications</span>
+                <p class="text-[#0d1b12] dark:text-gray-300 text-sm font-medium leading-normal">Notificaciones</p>
+              </a>
+            </div>
+          </div>
+          <div class="flex flex-col gap-1">
+            <a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-gray-200/50 dark:hover:bg-gray-800/50"
+              href="/">
+              <span class="material-symbols-outlined text-[#0d1b12] dark:text-gray-300">logout</span>
+              <p class="text-[#0d1b12] dark:text-gray-300 text-sm font-medium leading-normal">Cerrar Sesión</p>
+            </a>
+          </div>
+        </div>
+      </aside>
+      <main class="flex-1 p-4 sm:p-6 lg:p-10 overflow-y-auto">
+        <div class="layout-content-container flex flex-col max-w-[960px] mx-auto">
+          <div class="flex flex-col gap-8">
+            <div>
+              <h1 class="text-[#0d1b12] dark:text-gray-100 text-3xl font-bold leading-tight tracking-[-0.015em]">
+                Seguridad</h1>
+              <p class="text-gray-600 dark:text-gray-400 mt-1">Gestiona la seguridad de tu cuenta y mantén tus datos
+                protegidos.</p>
+            </div>
+            <div
+              class="p-4 sm:p-6 bg-white dark:bg-background-dark dark:border dark:border-gray-800 rounded-xl shadow-sm">
+              <h2
+                class="text-[#0d1b12] dark:text-gray-100 text-xl font-bold leading-tight tracking-[-0.015em] pb-4 border-b border-gray-200 dark:border-gray-700">
+                Cambiar Contraseña</h2>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-4 pt-6">
+                <label class="flex flex-col">
+                  <p class="text-[#0d1b12] dark:text-gray-200 text-base font-medium leading-normal pb-2">Contraseña
+                    Actual</p>
+                  <input
+                    class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#0d1b12] dark:text-gray-100 focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-gray-300 dark:border-gray-700 bg-background-light dark:bg-gray-800 focus:border-primary/80 h-12 placeholder:text-gray-500 p-3 text-base font-normal leading-normal"
+                    placeholder="••••••••" type="password" />
+                </label>
+                <div></div>
+                <label class="flex flex-col">
+                  <p class="text-[#0d1b12] dark:text-gray-200 text-base font-medium leading-normal pb-2">Nueva
+                    Contraseña</p>
+                  <input
+                    class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#0d1b12] dark:text-gray-100 focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-gray-300 dark:border-gray-700 bg-background-light dark:bg-gray-800 focus:border-primary/80 h-12 placeholder:text-gray-500 p-3 text-base font-normal leading-normal"
+                    placeholder="••••••••" type="password" />
+                </label>
+                <label class="flex flex-col">
+                  <p class="text-[#0d1b12] dark:text-gray-200 text-base font-medium leading-normal pb-2">Confirmar Nueva
+                    Contraseña</p>
+                  <input
+                    class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#0d1b12] dark:text-gray-100 focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-gray-300 dark:border-gray-700 bg-background-light dark:bg-gray-800 focus:border-primary/80 h-12 placeholder:text-gray-500 p-3 text-base font-normal leading-normal"
+                    placeholder="••••••••" type="password" />
+                </label>
+              </div>
+              <div class="flex justify-end mt-6">
+                <button
+                  class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-black text-sm font-bold leading-normal tracking-[0.015em]">
+                  <span class="truncate">Actualizar Contraseña</span>
+                </button>
+              </div>
+            </div>
+            <div
+              class="p-4 sm:p-6 bg-white dark:bg-background-dark dark:border dark:border-gray-800 rounded-xl shadow-sm">
+              <div class="pb-4 border-b border-gray-200 dark:border-gray-700">
+                <h2 class="text-[#0d1b12] dark:text-gray-100 text-xl font-bold leading-tight tracking-[-0.015em]">
+                  Autenticación de Dos Factores (2FA)</h2>
+                <p class="text-gray-600 dark:text-gray-400 mt-1">Añade una capa extra de seguridad a tu cuenta.</p>
+              </div>
+              <div class="flex items-center justify-between pt-6">
+                <div class="flex items-start gap-4">
+                  <span class="material-symbols-outlined text-green-500 text-3xl">verified_user</span>
+                  <div>
+                    <h3 class="text-[#0d1b12] dark:text-gray-100 text-base font-semibold">2FA está activado</h3>
+                    <p class="text-gray-600 dark:text-gray-400 text-sm">Tu cuenta está protegida con autenticación de
+                      dos factores.</p>
+                  </div>
+                </div>
+                <button
+                  class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-gray-200 dark:bg-gray-700 text-[#0d1b12] dark:text-gray-200 text-sm font-bold leading-normal tracking-[0.015em]">
+                  <span class="truncate">Desactivar</span>
+                </button>
+              </div>
+            </div>
+            <div
+              class="p-4 sm:p-6 bg-white dark:bg-background-dark dark:border dark:border-gray-800 rounded-xl shadow-sm">
+              <div class="pb-4 border-b border-gray-200 dark:border-gray-700">
+                <h2 class="text-[#0d1b12] dark:text-gray-100 text-xl font-bold leading-tight tracking-[-0.015em]">
+                  Historial de Sesiones</h2>
+                <p class="text-gray-600 dark:text-gray-400 mt-1">Revisa la actividad reciente de tu cuenta.</p>
+              </div>
+              <div class="flex flex-col divide-y divide-gray-200 dark:divide-gray-700">
+                <div class="flex justify-between items-center py-4">
+                  <div class="flex items-center gap-3">
+                    <span class="material-symbols-outlined text-gray-600 dark:text-gray-400">desktop_windows</span>
+                    <div>
+                      <p class="text-[#0d1b12] dark:text-gray-200 font-medium">Chrome en Windows</p>
+                      <p class="text-sm text-gray-500 dark:text-gray-400">Buenos Aires, Argentina <span
+                          class="text-primary">• Sesión actual</span></p>
+                    </div>
+                  </div>
+                  <button
+                    class="text-sm text-gray-500 hover:text-red-500 dark:text-gray-400 dark:hover:text-red-400">Cerrar</button>
+                </div>
+                <div class="flex justify-between items-center py-4">
+                  <div class="flex items-center gap-3">
+                    <span class="material-symbols-outlined text-gray-600 dark:text-gray-400">phone_iphone</span>
+                    <div>
+                      <p class="text-[#0d1b12] dark:text-gray-200 font-medium">App en iOS</p>
+                      <p class="text-sm text-gray-500 dark:text-gray-400">Córdoba, Argentina • Hace 2 días</p>
+                    </div>
+                  </div>
+                  <button
+                    class="text-sm text-gray-500 hover:text-red-500 dark:text-gray-400 dark:hover:text-red-400">Cerrar</button>
+                </div>
+                <div class="flex justify-between items-center py-4">
+                  <div class="flex items-center gap-3">
+                    <span class="material-symbols-outlined text-gray-600 dark:text-gray-400">tablet_mac</span>
+                    <div>
+                      <p class="text-[#0d1b12] dark:text-gray-200 font-medium">Safari en iPadOS</p>
+                      <p class="text-sm text-gray-500 dark:text-gray-400">Rosario, Argentina • Hace 1 semana</p>
+                    </div>
+                  </div>
+                  <button
+                    class="text-sm text-gray-500 hover:text-red-500 dark:text-gray-400 dark:hover:text-red-400">Cerrar</button>
+                </div>
+              </div>
+              <div class="flex justify-end mt-4">
+                <button
+                  class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-gray-200 dark:bg-gray-700 text-[#0d1b12] dark:text-gray-200 text-sm font-bold leading-normal tracking-[0.015em]">
+                  <span class="truncate">Cerrar todas las demás sesiones</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    const btnMenuMobile = document.getElementById('btnMenuMobile');
+    const sidebar = document.getElementById('sidebar');
+    const sidebarOverlay = document.getElementById('sidebarOverlay');
+
+    function toggleSidebar() {
+      sidebar.classList.toggle('-left-64');
+      sidebar.classList.toggle('left-0');
+      sidebarOverlay.classList.toggle('hidden');
+    }
+
+    btnMenuMobile?.addEventListener('click', toggleSidebar);
+    sidebarOverlay?.addEventListener('click', toggleSidebar);
+
+    // Cerrar menú al hacer click en un enlace (solo en móvil)
+    const sidebarLinks = sidebar.querySelectorAll('a');
+    sidebarLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        if (window.innerWidth < 768) {
+          toggleSidebar();
+        }
+      });
+    });
+  </script>
+</body>
+
+</html>

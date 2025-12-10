@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Página de inicio</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;700;800;900&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13ec5b",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#102216",
+                        "text-light": "#0d1b12",
+                        "text-dark": "#f6f8f6",
+                        "card-light": "#ffffff",
+                        "card-dark": "#182c1f",
+                        "border-light": "#cfe7d7",
+                        "border-dark": "#2a4b36"
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-display">
+    <div class="relative flex min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+        <div class="layout-container flex h-full grow flex-col">
+            <div class="md:px-10 lg:px-20 xl:px-40 flex flex-1 justify-center">
+                <div class="layout-content-container flex flex-col flex-1">
+                    <!-- TopNavBar -->
+                    <header
+                        class="relative flex items-center justify-between whitespace-nowrap border-b border-solid border-border-light dark:border-border-dark px-4 md:px-10 py-3">
+                        <div class="flex items-center gap-8">
+                            <div class="flex items-center gap-4 text-text-light dark:text-text-dark">
+                                <div class="size-6 text-primary">
+                                    <svg fill="currentColor" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                                        <g clip-path="url(#clip0_6_535)">
+                                            <path clip-rule="evenodd"
+                                                d="M47.2426 24L24 47.2426L0.757355 24L24 0.757355L47.2426 24ZM12.2426 21H35.7574L24 9.24264L12.2426 21Z"
+                                                fill-rule="evenodd"></path>
+                                        </g>
+                                        <defs>
+                                            <clippath id="clip0_6_535">
+                                                <rect fill="white" height="48" width="48"></rect>
+                                            </clippath>
+                                        </defs>
+                                    </svg>
+                                </div>
+                                <a href="/"
+                                    class="text-text-light dark:text-text-dark text-lg font-bold leading-tight tracking-[-0.015em]">
+                                    PairProgramming</a>
+                            </div>
+                        </div>
+                        <nav id="navMenu" class="hidden lg:flex flex-1 justify-end gap-8">
+                            <div class="flex items-center gap-9">
+                                <a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal"
+                                    href="/cursos">Cursos</a>
+                                <a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal"
+                                    href="/rutas">Rutas de Aprendizaje</a>
+                                <a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal"
+                                    href="/blog">Blog</a>
+                                <a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal"
+                                    href="/precios">Precios</a>
+                            </div>
+                            <div class="hidden lg:flex items-center gap-4">
+                                <a href="/perfil" class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10"
+                                    data-alt="User profile picture"
+                                    style='background-image: url("assets/imgs/no-profile.jpg");'>
+                                </a>
+                            </div>
+                        </nav>
+                        <div class="lg:hidden flex items-center gap-2">
+                            <a href="/perfil" class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10"
+                                data-alt="User profile picture"
+                                style='background-image: url("assets/imgs/no-profile.jpg");'>
+                            </a>
+                            <button id="btnMenu" class="text-text-light dark:text-text-dark p-2">
+                            <span class="material-symbols-outlined text-3xl">menu</span>
+                            </button>
+                        </div>
+                    </header>
+                    <main>
+                        <!-- HeroSection -->
+                        <div class="@container">
+                            <div
+                                class="flex flex-col gap-6 px-4 py-10 @[480px]:gap-8 @[864px]:flex-row-reverse items-center">
+                                <div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-xl @[480px]:h-auto @[480px]:min-w-[400px] @[864px]:w-full"
+                                    data-alt="Students collaborating on a programming project in a modern classroom setting."
+                                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAeX2r1c3jdxHClteu7y5XgV5WaMRIxBq-Vl_tQkyRxWmqUqq2Pghv1FYsv56VZQcSLocb-9WMg-rwyu7ScS5ygl1JWABhSa9jDOfniJzGDLrOVkfQ8K_OPvwQkp7xUa9lWChBEWB_jTicch7aDQ7wYuhtU2O_jDwfeR7ljgVCi7XFa8Dbi_43lG032egy1k01ZhkQGhegvZc5kibCR0JqDh_Cetw8rhn1tF3cyLJAP-ho9H92byHjf6l5Slf7w8fbBdu1YxuHznBBN");'>
+                                </div>
+                                <div
+                                    class="flex flex-col gap-6 @[480px]:min-w-[400px] @[480px]:gap-8 @[864px]:justify-center">
+                                    <div class="flex flex-col gap-2 text-left">
+                                        <h1
+                                            class="text-text-light dark:text-text-dark text-4xl font-black leading-tight tracking-[-0.033em] @[480px]:text-5xl @[480px]:font-black @[480px]:leading-tight @[480px]:tracking-[-0.033em]">
+                                            Transforma tu carrera con la programación</h1>
+                                        <h2
+                                            class="text-text-light/80 dark:text-text-dark/80 text-sm font-normal leading-normal @[480px]:text-base @[480px]:font-normal @[480px]:leading-normal">
+                                            Domina la programación con proyectos del mundo real e instructores expertos.
+                                        </h2>
+                                    </div>
+                                    <a href="/cursos"
+                                        class="flex min-w-[84px] w-fit max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 @[480px]:h-12 @[480px]:px-5 bg-primary text-background-dark text-sm font-bold leading-normal tracking-[0.015em] @[480px]:text-base @[480px]:font-bold @[480px]:leading-normal @[480px]:tracking-[0.015em]">
+                                        <span class="truncate">Explora los Cursos</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- FeatureSection -->
+                        <div class="flex flex-col gap-4 px-4 py-10">
+                            <h2
+                                class="text-text-light dark:text-text-dark text-[22px] font-bold leading-tight tracking-[-0.015em] pb-3 pt-5">
+                                ¿Por qué elegir nuestra escuela?</h2>
+                            <div class="grid grid-cols-[repeat(auto-fit,minmax(240px,1fr))] gap-4 p-0">
+                                <div
+                                    class="flex flex-1 gap-3 rounded-xl border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-4 flex-col">
+                                    <div class="text-primary"><span class="material-symbols-outlined"
+                                            style="font-size: 32px;">schedule</span></div>
+                                    <div class="flex flex-col gap-1">
+                                        <h3
+                                            class="text-text-light dark:text-text-dark text-base font-bold leading-tight">
+                                            Aprende a tu ritmo</h3>
+                                        <p
+                                            class="text-text-light/70 dark:text-text-dark/70 text-sm font-normal leading-normal">
+                                            Accede a los cursos en cualquier momento y lugar, y avanza a tu propia
+                                            velocidad.</p>
+                                    </div>
+                                </div>
+                                <div
+                                    class="flex flex-1 gap-3 rounded-xl border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-4 flex-col">
+                                    <div class="text-primary"><span class="material-symbols-outlined"
+                                            style="font-size: 32px;">work</span></div>
+                                    <div class="flex flex-col gap-1">
+                                        <h3
+                                            class="text-text-light dark:text-text-dark text-base font-bold leading-tight">
+                                            Proyectos Reales</h3>
+                                        <p
+                                            class="text-text-light/70 dark:text-text-dark/70 text-sm font-normal leading-normal">
+                                            Construye un portafolio sólido trabajando en proyectos que simulan desafíos
+                                            reales de la industria.</p>
+                                    </div>
+                                </div>
+                                <div
+                                    class="flex flex-1 gap-3 rounded-xl border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark p-4 flex-col">
+                                    <div class="text-primary"><span class="material-symbols-outlined"
+                                            style="font-size: 32px;">groups</span></div>
+                                    <div class="flex flex-col gap-1">
+                                        <h3
+                                            class="text-text-light dark:text-text-dark text-base font-bold leading-tight">
+                                            Comunidad Activa</h3>
+                                        <p
+                                            class="text-text-light/70 dark:text-text-dark/70 text-sm font-normal leading-normal">
+                                            Únete a una vibrante comunidad de estudiantes y mentores para resolver dudas
+                                            y colaborar.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Course Showcase Section -->
+                        <div class="flex flex-col gap-4 px-4 py-10">
+                            <h2
+                                class="text-text-light dark:text-text-dark text-[22px] font-bold leading-tight tracking-[-0.015em] pb-3 pt-5">
+                                Cursos Más Populares</h2>
+                            <div class="grid grid-cols-[repeat(auto-fit,minmax(280px,1fr))] gap-6">
+                                <!-- Course Card 1 -->
+                                <div
+                                    class="flex flex-col overflow-hidden rounded-xl border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark">
+                                    <div class="w-full h-40 bg-cover bg-center"
+                                        data-alt="Abstract code snippets for a Python course."
+                                        style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCgsoVxa5Hu4EZljn5UOzNKPNws4-GHXWzjhTUYQg_lalvrSEMXAKkZt145AGNhx51_pNYvQLXBTqNkNYQGY_JIlQUTttvHmVf9nLmBifKt6pcNjUMEm6LnYduZly1jZMmeJZyGS42ZW2lFU4RssnmSLpaxxbHifGzPzRJwpz0KbgImNr1w8TsWOTXuAu9eE06gnmfOmxD6n5CU5K5TCsSVQYX0NpqgFgC8voB9OnJl1CMQCc3uCEmjmrENSNfz4mXOITtSVLbl6uU9');">
+                                    </div>
+                                    <div class="p-4 flex flex-col gap-2 flex-grow">
+                                        <span
+                                            class="text-xs font-semibold text-blue-500 bg-blue-500/20 px-2 py-1 rounded-full w-fit">Python</span>
+                                        <h3 class="text-lg font-bold text-text-light dark:text-text-dark">Introducción a
+                                            Python</h3>
+                                        <p class="text-sm text-text-light/70 dark:text-text-dark/70 flex-grow">Aprende
+                                            los fundamentos de uno de los lenguajes más demandados del mundo.</p>
+                                        <a href="/curso"
+                                            class="mt-4 w-full flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary/20 text-text-light dark:text-text-dark text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary hover:text-background-dark transition-colors">Ver
+                                            Curso</a>
+                                    </div>
+                                </div>
+                                <!-- Course Card 2 -->
+                                <div
+                                    class="flex flex-col overflow-hidden rounded-xl border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark">
+                                    <div class="w-full h-40 bg-cover bg-center"
+                                        data-alt="Colorful JavaScript code on a dark screen."
+                                        style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDH4G12cTLoiwYKAnTzsoWazEnHjdLFOF4ispjZeMTRQBLvZOr37Z1T6Xey5Zlf-K_mDQSg1xxmL1yZdelz5X5gsFyfGbyJBnPtFZaloCKmDznb4MuuSiilQi4x4cMM9h3IEO-A1RGf_oy6ak-1nHMmEGNyfPg-uK8EUTIQ4z7L4B8KfuK1yE-657UQmIKzqgZHv1bQeYRki60QWozm2EBjfsndm_x520dNT95HNaGaaqoACYCZm86Vs2Q8L0r0u6DLAA876dnZeThy');">
+                                    </div>
+                                    <div class="p-4 flex flex-col gap-2 flex-grow">
+                                        <span
+                                            class="text-xs font-semibold text-yellow-500 bg-yellow-500/20 px-2 py-1 rounded-full w-fit">JavaScript</span>
+                                        <h3 class="text-lg font-bold text-text-light dark:text-text-dark">JavaScript
+                                            Moderno</h3>
+                                        <p class="text-sm text-text-light/70 dark:text-text-dark/70 flex-grow">Domina el
+                                            lenguaje de la web con ES6+ y frameworks populares.</p>
+                                        <a href="/curso"
+                                            class="mt-4 w-full flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary/20 text-text-light dark:text-text-dark text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary hover:text-background-dark transition-colors">Ver
+                                            Curso</a>
+                                    </div>
+                                </div>
+                                <!-- Course Card 3 -->
+                                <div
+                                    class="flex flex-col overflow-hidden rounded-xl border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark">
+                                    <div class="w-full h-40 bg-cover bg-center"
+                                        data-alt="Aesthetic user interface design mockups on a desk."
+                                        style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDi4myrAjd1lt5X9BcKTLhy5V0A9KLmMQ_60ge1g8-UzlnRPxBA4SuY1M_dv9eDnrmSmpF9htMuxM50voB_H7VQ07rWXIzp3ih-N0FjM8wHNfhJgaruJ3qd2qvWxCtFxFZ7vmvIPMHrUbgT0hgCn8rqdhvcz3vQJ1k1OcAc_YwtKKpp3-eXXW-DuAYvCkeC0IXSf9vm5dIel5cOM0kOni6pFAMi-AnXsY2UzOTj6yXwr9Hm6AxBtqYrrBXYXCKyyQm2LaBRH_Fx6VgP');">
+                                    </div>
+                                    <div class="p-4 flex flex-col gap-2 flex-grow">
+                                        <span
+                                            class="text-xs font-semibold text-purple-500 bg-purple-500/20 px-2 py-1 rounded-full w-fit">Diseño</span>
+                                        <h3 class="text-lg font-bold text-text-light dark:text-text-dark">Diseño de
+                                            Interfaces (UI/UX)</h3>
+                                        <p class="text-sm text-text-light/70 dark:text-text-dark/70 flex-grow">Crea
+                                            experiencias de usuario memorables y visualmente atractivas.</p>
+                                        <a href="/curso"
+                                            class="mt-4 w-full flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary/20 text-text-light dark:text-text-dark text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary hover:text-background-dark transition-colors">Ver
+                                            Curso</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Testimonials Section -->
+                        <div class="flex flex-col gap-4 px-4 py-10">
+                            <h2
+                                class="text-text-light dark:text-text-dark text-center text-[22px] font-bold leading-tight tracking-[-0.015em] pb-3 pt-5">
+                                Lo que dicen nuestros estudiantes</h2>
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                <!-- Testimonial Card 1 -->
+                                <div
+                                    class="flex flex-col gap-4 p-6 rounded-xl border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark">
+                                    <div class="flex items-center gap-4">
+                                        <img alt="Photo of a male student" class="w-14 h-14 rounded-full object-cover"
+                                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAb5GuvzxQFMH67QS7uo7kk7-6P66Kv4lvbt62Gnsezg0S55POZ5uTlyS3KbY74WTMShiqOKJsg_6VZ6DdxgisxeomauK63WxFCke3jL6g5zaL5hiYTNFXWJEBTOaAzmieyED08UR1lUIuSTgrfeOAjs6Zk2eyIXiwIc6PotwDYxSjSoTIp_3TuQuR0M15Q6jvjnmqELh-9pm6abR66uf_pyZxMmPZXHdNvkmeOjF35cxMmz1rErRS8S5NUtDtVUo0L_yb4g8EnRwvp" />
+                                        <div>
+                                            <p class="font-bold text-text-light dark:text-text-dark">Carlos Mendoza</p>
+                                            <p class="text-sm text-text-light/70 dark:text-text-dark/70">Ingeniero de
+                                                Software en TechCorp</p>
+                                        </div>
+                                    </div>
+                                    <blockquote class="text-text-light/90 dark:text-text-dark/90 italic">"Los proyectos
+                                        prácticos fueron clave para conseguir mi primer trabajo. La calidad del
+                                        contenido es increíble y la comunidad siempre está dispuesta a ayudar."
+                                    </blockquote>
+                                </div>
+                                <!-- Testimonial Card 2 -->
+                                <div
+                                    class="flex flex-col gap-4 p-6 rounded-xl border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark">
+                                    <div class="flex items-center gap-4">
+                                        <img alt="Photo of a female student" class="w-14 h-14 rounded-full object-cover"
+                                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfDm2AwgUxrSlmQlvbAEsUk0TQQAIBA_Gv0cKwFsw_HSFEpby89knSYAh6GeJGzd2jRufPYzl1Qn_jl_QhpdPz_oh9WeDL8SdhP8VftCynOTtnGSpLm28FHINhW0Ygus5xqo2CYpuGfv1kz3O51FGQS-8Rz02xeaQd9HYX_GaJodKHkZySAcFLG2VwOffE42_5EfNQbVJZTu8kfHP9GFTP64dS3DFyy7J45AJ5qFGcNtCWTfMqQY1UeVTxq6CZfq_U-ZxK44-pBrA2" />
+                                        <div>
+                                            <p class="font-bold text-text-light dark:text-text-dark">Ana Sofía Rojas</p>
+                                            <p class="text-sm text-text-light/70 dark:text-text-dark/70">Diseñadora UX
+                                                en Creative Solutions</p>
+                                        </div>
+                                    </div>
+                                    <blockquote class="text-text-light/90 dark:text-text-dark/90 italic">"Pasé de no
+                                        saber nada de diseño a liderar proyectos en mi empresa. El curso de UI/UX me dio
+                                        las herramientas y la confianza que necesitaba."</blockquote>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Final CTA Section -->
+                        <div class="px-4 py-16 text-center">
+                            <div
+                                class="bg-primary/20 dark:bg-primary/30 p-8 md:p-12 rounded-xl flex flex-col items-center gap-4">
+                                <h2 class="text-2xl md:text-3xl font-extrabold text-text-light dark:text-text-dark">
+                                    Únete a miles de estudiantes y construye tu futuro hoy</h2>
+                                <p class="text-text-light/80 dark:text-text-dark/80 max-w-xl">Empieza a aprender con
+                                    nuestros cursos gratuitos y da el primer paso hacia la carrera de tus sueños en
+                                    tecnología.</p>
+                                <a href="/registro"
+                                    class="mt-4 flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-6 bg-primary text-background-dark text-base font-bold leading-normal tracking-[0.015em]">
+                                    <span class="truncate">Crear mi cuenta gratis</span>
+                                </a>
+                            </div>
+                        </div>
+                    </main>
+                    <!-- Footer -->
+                    <footer class="border-t border-border-light dark:border-border-dark mt-10 py-10 px-4">
+                        <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                            <div class="flex flex-col gap-4">
+                                <h4 class="font-bold text-text-light dark:text-text-dark">Escuela</h4>
+                                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary"
+                                    href="/nosotros">Sobre nosotros</a>
+                                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary"
+                                    href="/blog">Blog</a>
+                                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary"
+                                    href="/carreras">Carreras</a>
+                            </div>
+                            <div class="flex flex-col gap-4">
+                                <h4 class="font-bold text-text-light dark:text-text-dark">Cursos</h4>
+                                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary"
+                                    href="/curso">Desarrollo Web</a>
+                                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary"
+                                    href="/curso">Ciencia de Datos</a>
+                                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary"
+                                    href="/curso">Diseño UI/UX</a>
+                            </div>
+                            <div class="flex flex-col gap-4">
+                                <h4 class="font-bold text-text-light dark:text-text-dark">Comunidad</h4>
+                                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary"
+                                    href="/foro">Foros</a>
+                                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary"
+                                    href="/eventos">Eventos</a>
+                                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary"
+                                    href="/mentores">Mentores</a>
+                            </div>
+                            <div class="flex flex-col gap-4">
+                                <h4 class="font-bold text-text-light dark:text-text-dark">Legal</h4>
+                                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary"
+                                    href="/terminos">Términos de Servicio</a>
+                                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary"
+                                    href="/politicas">Política de Privacidad</a>
+                            </div>
+                        </div>
+                        <div
+                            class="mt-10 pt-8 border-t border-border-light dark:border-border-dark flex justify-between items-center">
+                            <p class="text-sm text-text-light/70 dark:text-text-dark/70">© 2024 Escuela de Programación.
+                                Todos los derechos reservados.</p>
+                        </div>
+                    </footer>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="./main.js"></script>
+</body>
+
+</html>

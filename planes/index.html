@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html class="light" lang="es">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>Planes y Facturación</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <style>
+    .material-symbols-outlined {
+      font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+    }
+  </style>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#13ec5b",
+            "background-light": "#f6f8f6",
+            "background-dark": "#102216",
+          },
+          fontFamily: {
+            "display": ["Lexend", "sans-serif"]
+          },
+          borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+        },
+      },
+    }
+  </script>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-display text-[#0d1b12] dark:text-gray-200">
+  <div class="relative flex h-screen w-full flex-col group/design-root overflow-x-hidden">
+    <!-- Mobile Header -->
+    <header class="md:hidden flex items-center justify-between p-4 border-b border-gray-200 dark:border-gray-800">
+      <h1 class="text-lg font-bold">Planes y Facturación</h1>
+      <button id="btnMenuMobile" class="text-[#0d1b12] dark:text-gray-200 p-2">
+        <span class="material-symbols-outlined text-3xl">menu</span>
+      </button>
+    </header>
+    
+    <div class="flex flex-grow overflow-hidden">
+      <!-- Overlay for mobile -->
+      <div id="sidebarOverlay" class="hidden fixed inset-0 bg-black/50 z-40 md:hidden"></div>
+      
+      <!-- Side Navigation -->
+      <aside id="sidebar" class="w-64 flex-shrink-0 p-4 border-r border-gray-200 dark:border-gray-800 overflow-y-auto bg-background-light dark:bg-background-dark fixed md:static h-screen md:h-full z-50 -left-64 md:left-0 transition-all duration-300 top-0 md:top-auto">
+        <div class="flex h-full min-h-[700px] flex-col justify-between">
+          <div class="flex flex-col gap-4">
+            <div class="flex gap-3 items-center">
+              <div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10"
+                data-alt="User avatar image"
+                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuACiQfkVTDDwxTGkXQllROQhlyVzPPyRLYK1yl4daH10fBlj53oN8QjZTrzoZxOogldAtpc5p1NjcyVwG-mi8dGmdjhd-TFABGZQqmrrOQPgDS0KaHAb48gPzYlKN9lSSHtLa76IHZEbFtDQkYD64UUH1NKfaqsYKCpKuhDjv4HSZcTbAlyst_ho2RMPfK0SX-y0isZMPn-yeaX_InOn_-oRXXIWI27kGkyX6bxVveFcIG5e7xW5lNGcN-bAXtnPOAzk9AJydUqa1ln");'>
+              </div>
+              <div class="flex flex-col">
+                <h1 class="text-[#0d1b12] dark:text-gray-100 text-base font-medium leading-normal">Alex Morgan</h1>
+                <p class="text-primary/80 dark:text-primary/70 text-sm font-normal leading-normal">Plan Expert+</p>
+              </div>
+            </div>
+            <div class="flex flex-col gap-2 mt-4">
+              <a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-gray-200/50 dark:hover:bg-gray-800/50"
+                href="/">
+                <span class="material-symbols-outlined text-[#0d1b12] dark:text-gray-300">home</span>
+                <p class="text-[#0d1b12] dark:text-gray-300 text-sm font-medium leading-normal">Inicio</p>
+              </a>
+              <a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-gray-200/50 dark:hover:bg-gray-800/50"
+                href="/aprendizaje">
+                <span class="material-symbols-outlined text-[#0d1b12] dark:text-gray-300">school</span>
+                <p class="text-[#0d1b12] dark:text-gray-300 text-sm font-medium leading-normal">Mi aprendizaje</p>
+              </a>
+              <a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-gray-200/50 dark:hover:bg-gray-800/50"
+                href="/perfil">
+                <span class="material-symbols-outlined text-[#0d1b12] dark:text-gray-300">person</span>
+                <p class="text-[#0d1b12] dark:text-gray-100 text-sm font-medium leading-normal">Información Personal</p>
+              </a>
+              <a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-gray-200/50 dark:hover:bg-gray-800/50"
+                href="/seguridad">
+                <span class="material-symbols-outlined text-[#0d1b12] dark:text-gray-100">shield</span>
+                <p class="text-[#0d1b12] dark:text-gray-100 text-sm font-medium leading-normal">Seguridad</p>
+              </a>
+              <a class="flex items-center gap-3 px-3 py-2 rounded-lg bg-primary/20 text-primary dark:bg-primary/30"
+                href="/planes">
+                <span class="material-symbols-outlined text-[#0d1b12] dark:text-gray-300">credit_card</span>
+                <p class="text-[#0d1b12] dark:text-gray-300 text-sm font-medium leading-normal">Planes y Facturación</p>
+              </a>
+              <a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-gray-200/50 dark:hover:bg-gray-800/50"
+                href="/notificaciones">
+                <span class="material-symbols-outlined text-[#0d1b12] dark:text-gray-300">notifications</span>
+                <p class="text-[#0d1b12] dark:text-gray-300 text-sm font-medium leading-normal">Notificaciones</p>
+              </a>
+            </div>
+          </div>
+          <div class="flex flex-col gap-1">
+            <a class="flex items-center gap-3 px-3 py-2 rounded-lg hover:bg-gray-200/50 dark:hover:bg-gray-800/50"
+              href="/">
+              <span class="material-symbols-outlined text-[#0d1b12] dark:text-gray-300">logout</span>
+              <p class="text-[#0d1b12] dark:text-gray-300 text-sm font-medium leading-normal">Cerrar Sesión</p>
+            </a>
+          </div>
+        </div>
+      </aside>
+      <main class="flex-1 p-4 sm:p-6 lg:p-10 overflow-y-auto">
+        <div class="layout-content-container flex flex-col max-w-[960px] mx-auto gap-8">
+          <div class="flex flex-col">
+            <h1
+              class="text-[#0d1b12] dark:text-gray-100 text-2xl font-bold leading-tight tracking-[-0.015em] sm:text-3xl">
+              Planes y Facturación</h1>
+            <p class="text-gray-600 dark:text-gray-400 text-base font-normal leading-normal mt-1">Gestiona tu
+              suscripción, métodos de pago e historial de facturación.</p>
+          </div>
+          <div
+            class="p-4 sm:p-6 bg-white dark:bg-background-dark dark:border dark:border-gray-800 rounded-xl shadow-sm">
+            <h2
+              class="text-[#0d1b12] dark:text-gray-100 text-xl font-bold leading-tight tracking-[-0.015em] pb-4 border-b border-gray-200 dark:border-gray-700">
+              Tu Plan Actual</h2>
+            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 pt-6">
+              <div>
+                <p class="text-primary text-lg font-bold">Plan Expert+</p>
+                <p class="text-gray-600 dark:text-gray-400 mt-1">Tu suscripción se renueva el 15 de Julio, 2024.</p>
+              </div>
+              <button
+                class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-black text-sm font-bold leading-normal tracking-[0.015em] w-full sm:w-auto">
+                <span class="truncate">Cambiar de Plan</span>
+              </button>
+            </div>
+          </div>
+          <div
+            class="p-4 sm:p-6 bg-white dark:bg-background-dark dark:border dark:border-gray-800 rounded-xl shadow-sm">
+            <div
+              class="flex flex-col sm:flex-row sm:items-center sm:justify-between pb-4 border-b border-gray-200 dark:border-gray-700">
+              <h2 class="text-[#0d1b12] dark:text-gray-100 text-xl font-bold leading-tight tracking-[-0.015em]">Métodos
+                de Pago</h2>
+              <button
+                class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-9 px-4 border border-gray-300 dark:border-gray-700 text-[#0d1b12] dark:text-gray-200 text-sm font-medium leading-normal tracking-[0.015em] hover:bg-gray-100 dark:hover:bg-gray-800 w-full mt-4 sm:w-auto sm:mt-0">
+                <span class="truncate">Añadir Método</span>
+              </button>
+            </div>
+            <div class="pt-6">
+              <div class="flex items-center justify-between p-3 rounded-lg bg-gray-100 dark:bg-gray-800/50">
+                <div class="flex items-center gap-4">
+                  <img alt="Visa card icon" class="w-10 h-auto"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSFq5av6ggkbGPU5a-AW2lX2qInSmFaY-juHox_R3GIsrS58u4ibVwjLg3xHnDR0w_sGePqADlgL51libAepWokrL-40jS7gCRn23XxtHgRdYxk-6gcz72RjMIpGrsIygqRANA-juvAmunWUVEL8MLi8lpT-PPWFItlJh0dVbuv-eQC7fiKQnk0Y4Df51J5OKuLeMzrdc1buuqDey5noOy35p0-naPpBNi1B96TJVGM5oUpFpdPTjnHaYUWkBEaK6HHa6JyNU9-C8Z" />
+                  <div>
+                    <p class="text-[#0d1b12] dark:text-gray-200 font-medium">Visa terminada en 4242</p>
+                    <p class="text-gray-500 dark:text-gray-400 text-sm">Expira 12/2025</p>
+                  </div>
+                </div>
+                <button
+                  class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-8 px-3 text-red-600 dark:text-red-500 hover:bg-red-500/10 text-sm font-medium">
+                  <span class="material-symbols-outlined text-base mr-1">delete</span>
+                  <span class="truncate">Eliminar</span>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div
+            class="p-4 sm:p-6 bg-white dark:bg-background-dark dark:border dark:border-gray-800 rounded-xl shadow-sm">
+            <h2
+              class="text-[#0d1b12] dark:text-gray-100 text-xl font-bold leading-tight tracking-[-0.015em] pb-4 border-b border-gray-200 dark:border-gray-700">
+              Historial de Facturación</h2>
+            <div class="pt-2 flow-root">
+              <div class="-mx-4 -my-2 overflow-x-auto sm:-mx-6 lg:-mx-8">
+                <div class="inline-block min-w-full py-2 align-middle sm:px-6 lg:px-8">
+                  <table class="min-w-full divide-y divide-gray-200 dark:divide-gray-700">
+                    <thead>
+                      <tr>
+                        <th
+                          class="py-3.5 pl-4 pr-3 text-left text-sm font-semibold text-[#0d1b12] dark:text-gray-100 sm:pl-0"
+                          scope="col">Fecha</th>
+                        <th class="px-3 py-3.5 text-left text-sm font-semibold text-[#0d1b12] dark:text-gray-100"
+                          scope="col">Descripción</th>
+                        <th class="px-3 py-3.5 text-left text-sm font-semibold text-[#0d1b12] dark:text-gray-100"
+                          scope="col">Monto</th>
+                        <th class="relative py-3.5 pl-3 pr-4 sm:pr-0" scope="col">
+                          <span class="sr-only">Descargar</span>
+                        </th>
+                      </tr>
+                    </thead>
+                    <tbody class="divide-y divide-gray-200 dark:divide-gray-700">
+                      <tr>
+                        <td class="whitespace-nowrap py-4 pl-4 pr-3 text-sm text-gray-600 dark:text-gray-400 sm:pl-0">15
+                          Jun, 2024</td>
+                        <td class="whitespace-nowrap px-3 py-4 text-sm text-[#0d1b12] dark:text-gray-200">Suscripción
+                          Plan Expert+</td>
+                        <td class="whitespace-nowrap px-3 py-4 text-sm text-[#0d1b12] dark:text-gray-200">$29.99</td>
+                        <td class="relative whitespace-nowrap py-4 pl-3 pr-4 text-right text-sm font-medium sm:pr-0">
+                          <a class="text-primary hover:text-primary/80" href="#">Descargar<span class="sr-only">,
+                              Factura 15 Jun, 2024</span></a>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td class="whitespace-nowrap py-4 pl-4 pr-3 text-sm text-gray-600 dark:text-gray-400 sm:pl-0">15
+                          May, 2024</td>
+                        <td class="whitespace-nowrap px-3 py-4 text-sm text-[#0d1b12] dark:text-gray-200">Suscripción
+                          Plan Expert+</td>
+                        <td class="whitespace-nowrap px-3 py-4 text-sm text-[#0d1b12] dark:text-gray-200">$29.99</td>
+                        <td class="relative whitespace-nowrap py-4 pl-3 pr-4 text-right text-sm font-medium sm:pr-0">
+                          <a class="text-primary hover:text-primary/80" href="#">Descargar<span class="sr-only">,
+                              Factura 15 May, 2024</span></a>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td class="whitespace-nowrap py-4 pl-4 pr-3 text-sm text-gray-600 dark:text-gray-400 sm:pl-0">15
+                          Abr, 2024</td>
+                        <td class="whitespace-nowrap px-3 py-4 text-sm text-[#0d1b12] dark:text-gray-200">Suscripción
+                          Plan Expert+</td>
+                        <td class="whitespace-nowrap px-3 py-4 text-sm text-[#0d1b12] dark:text-gray-200">$29.99</td>
+                        <td class="relative whitespace-nowrap py-4 pl-3 pr-4 text-right text-sm font-medium sm:pr-0">
+                          <a class="text-primary hover:text-primary/80" href="#">Descargar<span class="sr-only">,
+                              Factura 15 Abr, 2024</span></a>
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    const btnMenuMobile = document.getElementById('btnMenuMobile');
+    const sidebar = document.getElementById('sidebar');
+    const sidebarOverlay = document.getElementById('sidebarOverlay');
+
+    function toggleSidebar() {
+      sidebar.classList.toggle('-left-64');
+      sidebar.classList.toggle('left-0');
+      sidebarOverlay.classList.toggle('hidden');
+    }
+
+    btnMenuMobile?.addEventListener('click', toggleSidebar);
+    sidebarOverlay?.addEventListener('click', toggleSidebar);
+
+    // Cerrar menú al hacer click en un enlace (solo en móvil)
+    const sidebarLinks = sidebar.querySelectorAll('a');
+    sidebarLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        if (window.innerWidth < 768) {
+          toggleSidebar();
+        }
+      });
+    });
+  </script>
+</body>
+
+</html>

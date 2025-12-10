@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html class="light" lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Sobre Nosotros</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;700;800;900&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13ec5b",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#102216",
+                        "text-light": "#0d1b12",
+                        "text-dark": "#f6f8f6",
+                        "card-light": "#ffffff",
+                        "card-dark": "#182c1f",
+                        "border-light": "#cfe7d7",
+                        "border-dark": "#2a4b36"
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-display">
+    <div class="relative flex min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+        <div class="layout-container flex h-full grow flex-col">
+            <div class="md:px-10 lg:px-20 xl:px-40 flex flex-1 justify-center">
+                <div class="layout-content-container flex flex-col flex-1">
+                    <header
+                        class="relative flex items-center justify-between whitespace-nowrap border-b border-solid border-border-light dark:border-border-dark px-4 md:px-10 py-3">
+                        <div class="flex items-center gap-8">
+                            <div class="flex items-center gap-4 text-text-light dark:text-text-dark">
+                                <div class="size-6 text-primary">
+                                    <svg fill="currentColor" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                                        <g clip-path="url(#clip0_6_535)">
+                                            <path clip-rule="evenodd"
+                                                d="M47.2426 24L24 47.2426L0.757355 24L24 0.757355L47.2426 24ZM12.2426 21H35.7574L24 9.24264L12.2426 21Z"
+                                                fill-rule="evenodd"></path>
+                                        </g>
+                                        <defs>
+                                            <clippath id="clip0_6_535">
+                                                <rect fill="white" height="48" width="48"></rect>
+                                            </clippath>
+                                        </defs>
+                                    </svg>
+                                </div>
+                                <a href="/"
+                                    class="text-text-light dark:text-text-dark text-lg font-bold leading-tight tracking-[-0.015em]">
+                                    PairProgramming</a>
+                            </div>
+                        </div>
+                        <nav id="navMenu" class="hidden lg:flex flex-1 justify-end gap-8">
+                            <div class="flex items-center gap-9">
+                                <a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal"
+                                    href="/cursos">Cursos</a>
+                                <a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal"
+                                    href="/rutas">Rutas de
+                                    Aprendizaje</a>
+                                <a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal"
+                                    href="/blog">Blog</a>
+                                <a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal"
+                                    href="/precios">Precios</a>
+                            </div>
+                            <div class="hidden lg:flex items-center gap-4">
+                                <a href="/perfil"
+                                    class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10"
+                                    data-alt="User profile picture"
+                                    style='background-image: url("../assets/imgs/no-profile.jpg");'>
+                                </a>
+                            </div>
+                        </nav>
+                        <div class="lg:hidden flex items-center gap-2">
+                            <a href="/perfil" class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10"
+                                data-alt="User profile picture"
+                                style='background-image: url("../assets/imgs/no-profile.jpg");'>
+                            </a>
+                            <button id="btnMenu" class="text-text-light dark:text-text-dark p-2">
+                                <span class="material-symbols-outlined text-3xl">menu</span>
+                            </button>
+                        </div>
+                    </header>
+                    <main>
+                        <section class="text-center py-16 px-4">
+                            <h1
+                                class="text-4xl md:text-5xl font-extrabold text-text-light dark:text-text-dark leading-tight tracking-tighter">
+                                Nuestra Misión es Tu Futuro</h1>
+                            <p class="mt-4 max-w-2xl mx-auto text-lg text-text-light/80 dark:text-text-dark/80">Creemos
+                                que la educación es la herramienta más poderosa para cambiar vidas. Por eso, nos
+                                dedicamos a formar a la próxima generación de líderes en tecnología.</p>
+                        </section>
+                        <section class="py-10 px-4">
+                            <div
+                                class="flex flex-col md:flex-row items-center gap-8 md:gap-12 bg-card-light dark:bg-card-dark border border-border-light dark:border-border-dark rounded-xl p-8">
+                                <img alt="Foto del fundador"
+                                    class="w-32 h-32 md:w-48 md:h-48 rounded-full object-cover flex-shrink-0 border-4 border-primary/50"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuAb5GuvzxQFMH67QS7uo7kk7-6P66Kv4lvbt62Gnsezg0S55POZ5uTlyS3KbY74WTMShiqOKJsg_6VZ6DdxgisxeomauK63WxFCke3jL6g5zaL5hiYTNFXWJEBTOaAzmieyED08UR1lUIuSTgrfeOAjs6Zk2eyIXiwIc6PotwDYxSjSoTIp_3TuQuR0M15Q6jvjnmqELh-9pm6abR66uf_pyZxMmPZXHdNvkmeOjF35cxMmz1rErRS8S5NUtDtVUo0L_yb4g8EnRwvp" />
+                                <div class="text-center md:text-left">
+                                    <h2 class="text-2xl font-bold text-text-light dark:text-text-dark">Un Mensaje de
+                                        Nuestro Fundador</h2>
+                                    <p class="mt-4 text-text-light/90 dark:text-text-dark/90 italic">"Comenzamos esta
+                                        escuela con una idea simple: hacer que la educación en tecnología de alta
+                                        calidad sea accesible para todos, sin importar su origen. Hoy, ver a miles de
+                                        estudiantes transformar sus vidas a través del código es nuestro mayor logro.
+                                        Este es solo el comienzo de nuestro viaje para democratizar el conocimiento y
+                                        crear oportunidades para el talento en todo el mundo."</p>
+                                    <p class="mt-4 font-bold text-text-light dark:text-text-dark">Carlos Mendoza,
+                                        Fundador y Director</p>
+                                </div>
+                            </div>
+                        </section>
+                        <section class="py-10 px-4">
+                            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                                <div class="flex flex-col items-center gap-3">
+                                    <div class="bg-primary/20 rounded-full p-3 text-primary"><span
+                                            class="material-symbols-outlined"
+                                            style="font-size: 32px;">rocket_launch</span></div>
+                                    <h3 class="text-xl font-bold text-text-light dark:text-text-dark">Misión</h3>
+                                    <p class="text-text-light/70 dark:text-text-dark/70">Empoderar a las personas a
+                                        través de la educación tecnológica para que construyan el futuro que desean.</p>
+                                </div>
+                                <div class="flex flex-col items-center gap-3">
+                                    <div class="bg-primary/20 rounded-full p-3 text-primary"><span
+                                            class="material-symbols-outlined" style="font-size: 32px;">visibility</span>
+                                    </div>
+                                    <h3 class="text-xl font-bold text-text-light dark:text-text-dark">Visión</h3>
+                                    <p class="text-text-light/70 dark:text-text-dark/70">Ser la comunidad de aprendizaje
+                                        en línea más influyente y efectiva para profesionales de la tecnología en el
+                                        mundo hispanohablante.</p>
+                                </div>
+                                <div class="flex flex-col items-center gap-3">
+                                    <div class="bg-primary/20 rounded-full p-3 text-primary"><span
+                                            class="material-symbols-outlined" style="font-size: 32px;">favorite</span>
+                                    </div>
+                                    <h3 class="text-xl font-bold text-text-light dark:text-text-dark">Valores</h3>
+                                    <p class="text-text-light/70 dark:text-text-dark/70">Nunca parar de aprender,
+                                        colaboración radical, impacto real y pasión por la enseñanza.</p>
+                                </div>
+                            </div>
+                        </section>
+                        <section class="py-10 px-4">
+                            <h2 class="text-center text-3xl font-extrabold text-text-light dark:text-text-dark mb-12">
+                                Nuestra Historia de Crecimiento</h2>
+                            <div class="relative">
+                                <div class="absolute left-1/2 -ml-0.5 w-1 bg-border-light dark:bg-border-dark h-full">
+                                </div>
+                                <div class="relative mb-12">
+                                    <div class="flex items-center flex-row-reverse md:flex-row">
+                                        <div class="w-full md:w-1/2 md:pr-8">
+                                            <div
+                                                class="bg-card-light dark:bg-card-dark p-6 rounded-xl border border-border-light dark:border-border-dark">
+                                                <p class="text-sm font-semibold text-primary">2020</p>
+                                                <h3 class="text-lg font-bold mt-1 text-text-light dark:text-text-dark">
+                                                    El Inicio</h3>
+                                                <p class="mt-2 text-text-light/70 dark:text-text-dark/70">Nace la idea
+                                                    con el lanzamiento de nuestros primeros 3 cursos y una comunidad de
+                                                    100 estudiantes pioneros.</p>
+                                            </div>
+                                        </div>
+                                        <div class="hidden md:flex w-1/2 justify-start"></div>
+                                        <div
+                                            class="absolute left-1/2 -ml-4 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-primary flex items-center justify-center text-background-dark">
+                                            <span class="material-symbols-outlined">flag</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="relative mb-12">
+                                    <div class="flex items-center">
+                                        <div class="hidden md:flex w-1/2 justify-end"></div>
+                                        <div class="w-full md:w-1/2 md:pl-8">
+                                            <div
+                                                class="bg-card-light dark:bg-card-dark p-6 rounded-xl border border-border-light dark:border-border-dark">
+                                                <p class="text-sm font-semibold text-primary">2021</p>
+                                                <h3 class="text-lg font-bold mt-1 text-text-light dark:text-text-dark">
+                                                    +10,000 Estudiantes</h3>
+                                                <p class="mt-2 text-text-light/70 dark:text-text-dark/70">Alcanzamos
+                                                    nuestro primer gran hito en la comunidad y expandimos nuestro
+                                                    catálogo a más de 50 cursos.</p>
+                                            </div>
+                                        </div>
+                                        <div
+                                            class="absolute left-1/2 -ml-4 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-primary flex items-center justify-center text-background-dark">
+                                            <span class="material-symbols-outlined">groups</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="relative mb-12">
+                                    <div class="flex items-center flex-row-reverse md:flex-row">
+                                        <div class="w-full md:w-1/2 md:pr-8">
+                                            <div
+                                                class="bg-card-light dark:bg-card-dark p-6 rounded-xl border border-border-light dark:border-border-dark">
+                                                <p class="text-sm font-semibold text-primary">2023</p>
+                                                <h3 class="text-lg font-bold mt-1 text-text-light dark:text-text-dark">
+                                                    Rutas de Aprendizaje</h3>
+                                                <p class="mt-2 text-text-light/70 dark:text-text-dark/70">Lanzamos las
+                                                    Rutas de Aprendizaje para guiar a los estudiantes desde cero hasta
+                                                    un nivel profesional en áreas específicas.</p>
+                                            </div>
+                                        </div>
+                                        <div class="hidden md:flex w-1/2 justify-start"></div>
+                                        <div
+                                            class="absolute left-1/2 -ml-4 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-primary flex items-center justify-center text-background-dark">
+                                            <span class="material-symbols-outlined">school</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="relative">
+                                    <div class="flex items-center">
+                                        <div class="hidden md:flex w-1/2 justify-end"></div>
+                                        <div class="w-full md:w-1/2 md:pl-8">
+                                            <div
+                                                class="bg-card-light dark:bg-card-dark p-6 rounded-xl border border-border-light dark:border-border-dark">
+                                                <p class="text-sm font-semibold text-primary">Hoy</p>
+                                                <h3 class="text-lg font-bold mt-1 text-text-light dark:text-text-dark">
+                                                    Impacto Global</h3>
+                                                <p class="mt-2 text-text-light/70 dark:text-text-dark/70">Con más de
+                                                    100,000 estudiantes en todo el mundo, seguimos comprometidos con
+                                                    nuestra misión de transformar el futuro.</p>
+                                            </div>
+                                        </div>
+                                        <div
+                                            class="absolute left-1/2 -ml-4 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-primary flex items-center justify-center text-background-dark">
+                                            <span class="material-symbols-outlined">public</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                        <section class="py-10 px-4">
+                            <div class="bg-primary/20 dark:bg-primary/30 p-8 md:p-12 rounded-xl">
+                                <div class="max-w-3xl mx-auto text-center">
+                                    <h2 class="text-2xl md:text-3xl font-extrabold text-text-light dark:text-text-dark">
+                                        Nuestra Filosofía Educativa</h2>
+                                    <p class="mt-4 text-text-light/80 dark:text-text-dark/80">No solo enseñamos a
+                                        programar, enseñamos a pensar como programador. Nuestro enfoque se basa en el
+                                        aprendizaje práctico y la resolución de problemas reales. Creemos que la mejor
+                                        forma de aprender es haciendo, por eso cada curso está lleno de proyectos que
+                                        construirás y desafíos que resolverás, preparándote para el mundo laboral desde
+                                        el primer día.</p>
+                                    <button
+                                        class="mt-6 flex mx-auto min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-6 bg-primary text-background-dark text-base font-bold leading-normal tracking-[0.015em]">
+                                        <span class="truncate">Explora Nuestros Cursos</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </section>
+                    </main>
+                    <footer class="border-t border-border-light dark:border-border-dark mt-10 py-10 px-4">
+                        <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                            <div class="flex flex-col gap-4">
+                                <h4 class="font-bold text-text-light dark:text-text-dark">Escuela</h4>
+                                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary"
+                                    href="/nosotros">Sobre nosotros</a>
+                                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary"
+                                    href="/blog">Blog</a>
+                                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary"
+                                    href="/carreras">Carreras</a>
+                            </div>
+                            <div class="flex flex-col gap-4">
+                                <h4 class="font-bold text-text-light dark:text-text-dark">Cursos</h4>
+                                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary"
+                                    href="/curso">Desarrollo Web</a>
+                                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary"
+                                    href="/curso">Ciencia de Datos</a>
+                                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary"
+                                    href="/curso">Diseño UI/UX</a>
+                            </div>
+                            <div class="flex flex-col gap-4">
+                                <h4 class="font-bold text-text-light dark:text-text-dark">Comunidad</h4>
+                                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary"
+                                    href="/foro">Foros</a>
+                                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary"
+                                    href="/eventos">Eventos</a>
+                                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary"
+                                    href="/mentores">Mentores</a>
+                            </div>
+                            <div class="flex flex-col gap-4">
+                                <h4 class="font-bold text-text-light dark:text-text-dark">Legal</h4>
+                                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary"
+                                    href="/terminos">Términos de Servicio</a>
+                                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary"
+                                    href="/politicas">Política de Privacidad</a>
+                            </div>
+                        </div>
+                        <div
+                            class="mt-10 pt-8 border-t border-border-light dark:border-border-dark flex justify-between items-center">
+                            <p class="text-sm text-text-light/70 dark:text-text-dark/70">© 2024 Escuela de Programación.
+                                Todos los derechos reservados.</p>
+                        </div>
+                    </footer>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="../main.js"></script>
+</body>
+
+</html>

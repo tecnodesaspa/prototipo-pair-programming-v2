@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html class="light" lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Mentores</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;700;800;900&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13ec5b",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#102216",
+                        "text-light": "#0d1b12",
+                        "text-dark": "#f6f8f6",
+                        "card-light": "#ffffff",
+                        "card-dark": "#182c1f",
+                        "border-light": "#cfe7d7",
+                        "border-dark": "#2a4b36"
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-display">
+    <div class="relative flex min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+        <div class="layout-container flex h-full grow flex-col">
+            <div class="md:px-10 lg:px-20 xl:px-40 flex flex-1 justify-center">
+                <div class="layout-content-container flex flex-col flex-1">
+                    <!-- TopNavBar -->
+                    <header
+                        class="relative flex items-center justify-between whitespace-nowrap border-b border-solid border-border-light dark:border-border-dark px-4 md:px-10 py-3">
+                        <div class="flex items-center gap-8">
+                            <div class="flex items-center gap-4 text-text-light dark:text-text-dark">
+                                <div class="size-6 text-primary">
+                                    <svg fill="currentColor" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                                        <g clip-path="url(#clip0_6_535)">
+                                            <path clip-rule="evenodd"
+                                                d="M47.2426 24L24 47.2426L0.757355 24L24 0.757355L47.2426 24ZM12.2426 21H35.7574L24 9.24264L12.2426 21Z"
+                                                fill-rule="evenodd"></path>
+                                        </g>
+                                        <defs>
+                                            <clippath id="clip0_6_535">
+                                                <rect fill="white" height="48" width="48"></rect>
+                                            </clippath>
+                                        </defs>
+                                    </svg>
+                                </div>
+                                <a href="/"
+                                    class="text-text-light dark:text-text-dark text-lg font-bold leading-tight tracking-[-0.015em]">
+                                    PairProgramming</a>
+                            </div>
+                        </div>
+                        <nav id="navMenu" class="hidden lg:flex flex-1 justify-end gap-8">
+                            <div class="flex items-center gap-9">
+                                <a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal"
+                                    href="/cursos">Cursos</a>
+                                <a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal"
+                                    href="/rutas">Rutas de
+                                    Aprendizaje</a>
+                                <a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal"
+                                    href="/blog">Blog</a>
+                                <a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal"
+                                    href="/precios">Precios</a>
+                            </div>
+                            <div class="hidden lg:flex items-center gap-4">
+                                <a href="/perfil"
+                                    class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10"
+                                    data-alt="User profile picture"
+                                    style='background-image: url("../assets/imgs/no-profile.jpg");'>
+                                </a>
+                            </div>
+                        </nav>
+                        <div class="lg:hidden flex items-center gap-2">
+                            <a href="/perfil" class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10"
+                                data-alt="User profile picture"
+                                style='background-image: url("../assets/imgs/no-profile.jpg");'>
+                            </a>
+                            <button id="btnMenu" class="text-text-light dark:text-text-dark p-2">
+                                <span class="material-symbols-outlined text-3xl">menu</span>
+                            </button>
+                        </div>
+                    </header>
+                    <main>
+                        <div class="px-4 py-16 text-center">
+                            <div class="flex flex-col items-center gap-4">
+                                <h1 class="text-4xl md:text-5xl font-extrabold text-text-light dark:text-text-dark">
+                                    Conoce a nuestros mentores</h1>
+                                <p class="text-text-light/80 dark:text-text-dark/80 max-w-2xl text-lg">Aprende de
+                                    profesionales con años de experiencia en la industria tecnológica. Nuestros mentores
+                                    están aquí para guiarte en cada paso de tu camino.</p>
+                            </div>
+                        </div>
+                        <div class="px-4 py-10">
+                            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                                <div
+                                    class="flex flex-col overflow-hidden rounded-xl border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark text-center items-center p-6">
+                                    <img alt="Foto de Elena Valdés"
+                                        class="w-32 h-32 rounded-full object-cover mb-4 border-4 border-primary/50"
+                                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfDm2AwgUxrSlmQlvbAEsUk0TQQAIBA_Gv0cKwFsw_HSFEpby89knSYAh6GeJGzd2jRufPYzl1Qn_jl_QhpdPz_oh9WeDL8SdhP8VftCynOTtnGSpLm28FHINhW0Ygus5xqo2CYpuGfv1kz3O51FGQS-8Rz02xeaQd9HYX_GaJodKHkZySAcFLG2VwOffE42_5EfNQbVJZTu8kfHP9GFTP64dS3DFyy7J45AJ5qFGcNtCWTfMqQY1UeVTxq6CZfq_U-ZxK44-pBrA2" />
+                                    <h3 class="text-xl font-bold text-text-light dark:text-text-dark">Elena Valdés</h3>
+                                    <p class="text-sm text-primary font-medium">Desarrolladora Full-Stack Senior</p>
+                                    <p class="text-sm text-text-light/70 dark:text-text-dark/70 mt-3 mb-4">Experta en
+                                        JavaScript, React y Node.js. Apasionada por construir aplicaciones web
+                                        escalables y crear experiencias de usuario fluidas.</p>
+                                    <div class="flex flex-wrap gap-2 justify-center">
+                                        <span
+                                            class="text-xs font-semibold text-yellow-500 bg-yellow-500/20 px-2 py-1 rounded-full">JavaScript</span>
+                                        <span
+                                            class="text-xs font-semibold text-blue-500 bg-blue-500/20 px-2 py-1 rounded-full">React</span>
+                                        <span
+                                            class="text-xs font-semibold text-green-500 bg-green-500/20 px-2 py-1 rounded-full">Node.js</span>
+                                    </div>
+                                </div>
+                                <div
+                                    class="flex flex-col overflow-hidden rounded-xl border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark text-center items-center p-6">
+                                    <img alt="Foto de Javier Gómez"
+                                        class="w-32 h-32 rounded-full object-cover mb-4 border-4 border-primary/50"
+                                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuAb5GuvzxQFMH67QS7uo7kk7-6P66Kv4lvbt62Gnsezg0S55POZ5uTlyS3KbY74WTMShiqOKJsg_6VZ6DdxgisxeomauK63WxFCke3jL6g5zaL5hiYTNFXWJEBTOaAzmieyED08UR1lUIuSTgrfeOAjs6Zk2eyIXiwIc6PotwDYxSjSoTIp_3TuQuR0M15Q6jvjnmqELh-9pm6abR66uf_pyZxMmPZXHdNvkmeOjF35cxMmz1rErRS8S5NUtDtVUo0L_yb4g8EnRwvp" />
+                                    <h3 class="text-xl font-bold text-text-light dark:text-text-dark">Javier Gómez</h3>
+                                    <p class="text-sm text-primary font-medium">Científico de Datos &amp; IA</p>
+                                    <p class="text-sm text-text-light/70 dark:text-text-dark/70 mt-3 mb-4">Especialista
+                                        en Machine Learning e Inteligencia Artificial con experiencia en Python. Le
+                                        encanta transformar datos en soluciones innovadoras.</p>
+                                    <div class="flex flex-wrap gap-2 justify-center">
+                                        <span
+                                            class="text-xs font-semibold text-blue-500 bg-blue-500/20 px-2 py-1 rounded-full">Python</span>
+                                        <span
+                                            class="text-xs font-semibold text-orange-500 bg-orange-500/20 px-2 py-1 rounded-full">Machine
+                                            Learning</span>
+                                        <span
+                                            class="text-xs font-semibold text-indigo-500 bg-indigo-500/20 px-2 py-1 rounded-full">IA</span>
+                                    </div>
+                                </div>
+                                <div
+                                    class="flex flex-col overflow-hidden rounded-xl border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark text-center items-center p-6">
+                                    <img alt="Foto de Sofía Castillo"
+                                        class="w-32 h-32 rounded-full object-cover mb-4 border-4 border-primary/50"
+                                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuDi4myrAjd1lt5X9BcKTLhy5V0A9KLmMQ_60ge1g8-UzlnRPxBA4SuY1M_dv9eDnrmSmpF9htMuxM50voB_H7VQ07rWXIzp3ih-N0FjM8wHNfhJgaruJ3qd2qvWxCtFxFZ7vmvIPMHrUbgT0hgCn8rqdhvcz3vQJ1k1OcAc_YwtKKpp3-eXXW-DuAYvCkeC0IXSf9vm5dIel5cOM0kOni6pFAMi-AnXsY2UzOTj6yXwr9Hm6AxBtqYrrBXYXCKyyQm2LaBRH_Fx6VgP" />
+                                    <h3 class="text-xl font-bold text-text-light dark:text-text-dark">Sofía Castillo
+                                    </h3>
+                                    <p class="text-sm text-primary font-medium">Diseñadora de Producto (UI/UX)</p>
+                                    <p class="text-sm text-text-light/70 dark:text-text-dark/70 mt-3 mb-4">Enfocada en
+                                        crear productos digitales intuitivos y atractivos. Domina Figma, Sketch y la
+                                        investigación de usuarios.</p>
+                                    <div class="flex flex-wrap gap-2 justify-center">
+                                        <span
+                                            class="text-xs font-semibold text-purple-500 bg-purple-500/20 px-2 py-1 rounded-full">Diseño
+                                            UI</span>
+                                        <span
+                                            class="text-xs font-semibold text-pink-500 bg-pink-500/20 px-2 py-1 rounded-full">Diseño
+                                            UX</span>
+                                        <span
+                                            class="text-xs font-semibold text-red-500 bg-red-500/20 px-2 py-1 rounded-full">Figma</span>
+                                    </div>
+                                </div>
+                                <div
+                                    class="flex flex-col overflow-hidden rounded-xl border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark text-center items-center p-6">
+                                    <img alt="Foto de Ricardo Peña"
+                                        class="w-32 h-32 rounded-full object-cover mb-4 border-4 border-primary/50"
+                                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuAeX2r1c3jdxHClteu7y5XgV5WaMRIxBq-Vl_tQkyRxWmqUqq2Pghv1FYsv56VZQcSLocb-9WMg-rwyu7ScS5ygl1JWABhSa9jDOfniJzGDLrOVkfQ8K_OPvwQkp7xUa9lWChBEWB_jTicch7aDQ7wYuhtU2O_jDwfeR7ljgVCi7XFa8Dbi_43lG032egy1k01ZhkQGhegvZc5kibCR0JqDh_Cetw8rhn1tF3cyLJAP-ho9H92byHjf6l5Slf7w8fbBdu1YxuHznBBN" />
+                                    <h3 class="text-xl font-bold text-text-light dark:text-text-dark">Ricardo Peña</h3>
+                                    <p class="text-sm text-primary font-medium">Ingeniero DevOps</p>
+                                    <p class="text-sm text-text-light/70 dark:text-text-dark/70 mt-3 mb-4">Apasionado
+                                        por la automatización, la nube y la cultura DevOps. Con experiencia en AWS,
+                                        Docker y Kubernetes.</p>
+                                    <div class="flex flex-wrap gap-2 justify-center">
+                                        <span
+                                            class="text-xs font-semibold text-orange-500 bg-orange-500/20 px-2 py-1 rounded-full">AWS</span>
+                                        <span
+                                            class="text-xs font-semibold text-blue-500 bg-blue-500/20 px-2 py-1 rounded-full">Docker</span>
+                                        <span
+                                            class="text-xs font-semibold text-indigo-500 bg-indigo-500/20 px-2 py-1 rounded-full">Kubernetes</span>
+                                    </div>
+                                </div>
+                                <div
+                                    class="flex flex-col overflow-hidden rounded-xl border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark text-center items-center p-6">
+                                    <img alt="Foto de Laura Méndez"
+                                        class="w-32 h-32 rounded-full object-cover mb-4 border-4 border-primary/50"
+                                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuCgsoVxa5Hu4EZljn5UOzNKPNws4-GHXWzjhTUYQg_lalvrSEMXAKkZt145AGNhx51_pNYvQLXBTqNkNYQGY_JIlQUTttvHmVf9nLmBifKt6pcNjUMEm6LnYduZly1jZMmeJZyGS42ZW2lFU4RssnmSLpaxxbHifGzPzRJwpz0KbgImNr1w8TsWOTXuAu9eE06gnmfOmxD6n5CU5K5TCsSVQYX0NpqgFgC8voB9OnJl1CMQCc3uCEmjmrENSNfz4mXOITtSVLbl6uU9" />
+                                    <h3 class="text-xl font-bold text-text-light dark:text-text-dark">Laura Méndez</h3>
+                                    <p class="text-sm text-primary font-medium">Desarrolladora Móvil (iOS)</p>
+                                    <p class="text-sm text-text-light/70 dark:text-text-dark/70 mt-3 mb-4">Especialista
+                                        en el ecosistema de Apple, creando apps nativas con Swift y SwiftUI. Su enfoque
+                                        es el rendimiento y la calidad.</p>
+                                    <div class="flex flex-wrap gap-2 justify-center">
+                                        <span
+                                            class="text-xs font-semibold text-orange-500 bg-orange-500/20 px-2 py-1 rounded-full">iOS</span>
+                                        <span
+                                            class="text-xs font-semibold text-red-500 bg-red-500/20 px-2 py-1 rounded-full">Swift</span>
+                                        <span
+                                            class="text-xs font-semibold text-blue-500 bg-blue-500/20 px-2 py-1 rounded-full">SwiftUI</span>
+                                    </div>
+                                </div>
+                                <div
+                                    class="flex flex-col overflow-hidden rounded-xl border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark text-center items-center p-6">
+                                    <img alt="Foto de David Serrano"
+                                        class="w-32 h-32 rounded-full object-cover mb-4 border-4 border-primary/50"
+                                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuDH4G12cTLoiwYKAnTzsoWazEnHjdLFOF4ispjZeMTRQBLvZOr37Z1T6Xey5Zlf-K_mDQSg1xxmL1yZdelz5X5gsFyfGbyJBnPtFZaloCKmDznb4MuuSiilQi4x4cMM9h3IEO-A1RGf_oy6ak-1nHMmEGNyfPg-uK8EUTIQ4z7L4B8KfuK1yE-657UQmIKzqgZHv1bQeYRki60QWozm2EBjfsndm_x520dNT95HNaGaaqoACYCZm86Vs2Q8L0r0u6DLAA876dnZeThy" />
+                                    <h3 class="text-xl font-bold text-text-light dark:text-text-dark">David Serrano</h3>
+                                    <p class="text-sm text-primary font-medium">Experto en Ciberseguridad</p>
+                                    <p class="text-sm text-text-light/70 dark:text-text-dark/70 mt-3 mb-4">Profesional
+                                        en seguridad ofensiva y defensiva. Ayuda a los estudiantes a entender cómo
+                                        proteger sistemas y redes de amenazas.</p>
+                                    <div class="flex flex-wrap gap-2 justify-center">
+                                        <span
+                                            class="text-xs font-semibold text-red-500 bg-red-500/20 px-2 py-1 rounded-full">Ciberseguridad</span>
+                                        <span
+                                            class="text-xs font-semibold text-gray-500 bg-gray-500/20 px-2 py-1 rounded-full">Redes</span>
+                                        <span
+                                            class="text-xs font-semibold text-green-500 bg-green-500/20 px-2 py-1 rounded-full">Ethical
+                                            Hacking</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="flex flex-col gap-4 px-4 py-10">
+                            <h2
+                                class="text-text-light dark:text-text-dark text-center text-[22px] font-bold leading-tight tracking-[-0.015em] pb-3 pt-5">
+                                Lo que dicen de nuestros mentores</h2>
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                <div
+                                    class="flex flex-col gap-4 p-6 rounded-xl border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark">
+                                    <div class="flex items-center gap-4">
+                                        <img alt="Foto de un estudiante" class="w-14 h-14 rounded-full object-cover"
+                                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAb5GuvzxQFMH67QS7uo7kk7-6P66Kv4lvbt62Gnsezg0S55POZ5uTlyS3KbY74WTMShiqOKJsg_6VZ6DdxgisxeomauK63WxFCke3jL6g5zaL5hiYTNFXWJEBTOaAzmieyED08UR1lUIuSTgrfeOAjs6Zk2eyIXiwIc6PotwDYxSjSoTIp_3TuQuR0M15Q6jvjnmqELh-9pm6abR66uf_pyZxMmPZXHdNvkmeOjF35cxMmz1rErRS8S5NUtDtVUo0L_yb4g8EnRwvp" />
+                                        <div>
+                                            <p class="font-bold text-text-light dark:text-text-dark">Carlos Mendoza</p>
+                                            <p class="text-sm text-text-light/70 dark:text-text-dark/70">Sobre Elena
+                                                Valdés</p>
+                                        </div>
+                                    </div>
+                                    <blockquote class="text-text-light/90 dark:text-text-dark/90 italic">"Elena no solo
+                                        enseña a programar, te enseña a pensar como un programador. Su paciencia y
+                                        experiencia fueron fundamentales para mi desarrollo."</blockquote>
+                                </div>
+                                <div
+                                    class="flex flex-col gap-4 p-6 rounded-xl border border-border-light dark:border-border-dark bg-card-light dark:bg-card-dark">
+                                    <div class="flex items-center gap-4">
+                                        <img alt="Foto de una estudiante" class="w-14 h-14 rounded-full object-cover"
+                                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfDm2AwgUxrSlmQlvbAEsUk0TQQAIBA_Gv0cKwFsw_HSFEpby89knSYAh6GeJGzd2jRufPYzl1Qn_jl_QhpdPz_oh9WeDL8SdhP8VftCynOTtnGSpLm28FHINhW0Ygus5xqo2CYpuGfv1kz3O51FGQS-8Rz02xeaQd9HYX_GaJodKHkZySAcFLG2VwOffE42_5EfNQbVJZTu8kfHP9GFTP64dS3DFyy7J45AJ5qFGcNtCWTfMqQY1UeVTxq6CZfq_U-ZxK44-pBrA2" />
+                                        <div>
+                                            <p class="font-bold text-text-light dark:text-text-dark">Ana Sofía Rojas</p>
+                                            <p class="text-sm text-text-light/70 dark:text-text-dark/70">Sobre Sofía
+                                                Castillo</p>
+                                        </div>
+                                    </div>
+                                    <blockquote class="text-text-light/90 dark:text-text-dark/90 italic">"Gracias a
+                                        Sofía, descubrí mi pasión por el diseño UX. Sus consejos prácticos y su feedback
+                                        constructivo me ayudaron a crear un portafolio increíble."</blockquote>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="px-4 py-16 text-center">
+                            <div
+                                class="bg-primary/20 dark:bg-primary/30 p-8 md:p-12 rounded-xl flex flex-col items-center gap-4">
+                                <h2 class="text-2xl md:text-3xl font-extrabold text-text-light dark:text-text-dark">
+                                    ¿Listo para aprender de los mejores?</h2>
+                                <p class="text-text-light/80 dark:text-text-dark/80 max-w-xl">Únete a nuestra comunidad
+                                    y comienza a transformar tu carrera con la guía de expertos de la industria.</p>
+                                <button
+                                    class="mt-4 flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-6 bg-primary text-background-dark text-base font-bold leading-normal tracking-[0.015em]">
+                                    <span class="truncate">Explorar Cursos</span>
+                                </button>
+                            </div>
+                        </div>
+                    </main>
+                    <footer class="border-t border-border-light dark:border-border-dark mt-10 py-10 px-4">
+                        <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                            <div class="flex flex-col gap-4">
+                                <h4 class="font-bold text-text-light dark:text-text-dark">Escuela</h4>
+                                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary"
+                                    href="/nosotros">Sobre nosotros</a>
+                                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary"
+                                    href="/blog">Blog</a>
+                                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary"
+                                    href="/carreras">Carreras</a>
+                            </div>
+                            <div class="flex flex-col gap-4">
+                                <h4 class="font-bold text-text-light dark:text-text-dark">Cursos</h4>
+                                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary"
+                                    href="/curso">Desarrollo Web</a>
+                                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary"
+                                    href="/curso">Ciencia de Datos</a>
+                                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary"
+                                    href="/curso">Diseño UI/UX</a>
+                            </div>
+                            <div class="flex flex-col gap-4">
+                                <h4 class="font-bold text-text-light dark:text-text-dark">Comunidad</h4>
+                                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary"
+                                    href="/foro">Foros</a>
+                                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary"
+                                    href="/eventos">Eventos</a>
+                                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary"
+                                    href="/mentores">Mentores</a>
+                            </div>
+                            <div class="flex flex-col gap-4">
+                                <h4 class="font-bold text-text-light dark:text-text-dark">Legal</h4>
+                                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary"
+                                    href="/terminos">Términos de Servicio</a>
+                                <a class="text-sm text-text-light/80 dark:text-text-dark/80 hover:text-primary"
+                                    href="/politicas">Política de Privacidad</a>
+                            </div>
+                        </div>
+                        <div
+                            class="mt-10 pt-8 border-t border-border-light dark:border-border-dark flex justify-between items-center">
+                            <p class="text-sm text-text-light/70 dark:text-text-dark/70">© 2024 Escuela de Programación.
+                                Todos los derechos reservados.</p>
+                        </div>
+                    </footer>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="../main.js"></script>
+</body>
+
+</html>

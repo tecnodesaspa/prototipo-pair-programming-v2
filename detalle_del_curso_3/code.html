@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Detalle del curso</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100;200;300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#13ec5b",
+            "background-light": "#f6f8f6",
+            "background-dark": "#102216",
+          },
+          fontFamily: {
+            "display": ["Lexend", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<header class="sticky top-0 z-50 w-full border-b border-gray-200/50 dark:border-gray-800/50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between whitespace-nowrap h-16">
+<div class="flex items-center gap-4 text-gray-900 dark:text-white">
+<div class="size-6 text-primary">
+<svg fill="currentColor" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_6_535)">
+<path clip-rule="evenodd" d="M47.2426 24L24 47.2426L0.757355 24L24 0.757355L47.2426 24ZM12.2426 21H35.7574L24 9.24264L12.2426 21Z" fill-rule="evenodd"></path>
+</g>
+<defs>
+<clipPath id="clip0_6_535">
+<rect fill="white" height="48" width="48"></rect>
+</clipPath>
+</defs>
+</svg>
+</div>
+<h2 class="text-lg font-bold tracking-[-0.015em]">Escuela de Programación</h2>
+</div>
+<div class="hidden md:flex flex-1 justify-end items-center gap-8">
+<div class="flex items-center gap-9 text-sm font-medium text-gray-700 dark:text-gray-300">
+<a class="hover:text-primary transition-colors" href="#">Cursos</a>
+<a class="hover:text-primary transition-colors" href="#">Rutas de Aprendizaje</a>
+<a class="hover:text-primary transition-colors" href="#">Comunidad</a>
+</div>
+<div class="flex items-center gap-2">
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-gray-900 text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Crear Cuenta</span>
+</button>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-gray-200 dark:bg-gray-800 text-gray-900 dark:text-gray-100 text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Iniciar Sesión</span>
+</button>
+</div>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="User avatar placeholder" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBocguU7fLRnzxAbNNhEMbSmFOXL8pyLXRHWvQW1TGjeCyYI2MYoXPKgym-X_Iby669B6sD5LHBGoIS-nAynRXDekq3LcMsaVqP_BPyyBy_7f9lxa_DqMbvOc5aqYdNdWjeqfTfpEZ4f3T_4bIpRJp8YgGfSh0d9Azvq57MHZcf2DhPB28sy7Des-0TdRC3q64xAtJs28Ivy0ywFDMjs1_BilHEryv4HWtpYhGTwdFFm_ibr5Awdgb25HDb0AGBBgd1kgC128DE1wWl");'></div>
+</div>
+</div>
+</div>
+</header>
+<main class="layout-container flex h-full grow flex-col">
+<div class="px-4 sm:px-6 lg:px-8 py-8 lg:py-12 max-w-7xl mx-auto w-full">
+<div class="layout-content-container flex flex-col w-full">
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8 lg:gap-12">
+<div class="lg:col-span-2 flex flex-col gap-8">
+<div class="relative flex items-center justify-center bg-gray-900 bg-cover bg-center aspect-video rounded-xl overflow-hidden shadow-lg" data-alt="Course introduction video thumbnail" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAvh5sNMTxCxJyAJJm3E8A5KxoyJGfiUP_DwTdD7EW5uNCfciktRn0-SQN1l2leC7mzxJMaBKZ1ZrGaup0mlbZvLKJG-0WsKA9SiZuGnM_E2vCHa1jcf9hE7p1MNFiyfrnWEPWTzBIv4esGIPBzNvj7GeGgCWK9YrrYaKSNf5YndIfRYrWAaFtHs2DeI-eqciq9c4J4Gnfwh4xbp08Ef4ne8j7k-ft9JmlCDXKIvVfeBv8ATqko5BYUjWMc7XOeo7045nxiJIqGZI1h");'>
+<div class="absolute inset-0 bg-black/30"></div>
+<button class="relative flex shrink-0 items-center justify-center rounded-full size-20 bg-white/20 text-white backdrop-blur-sm hover:bg-white/30 transition-all">
+<span class="material-symbols-outlined !text-5xl">play_arrow</span>
+</button>
+</div>
+<div class="flex flex-col gap-3">
+<h1 class="text-gray-900 dark:text-white text-4xl lg:text-5xl font-black leading-tight tracking-[-0.033em]">Curso de JavaScript Moderno: De Cero a Experto</h1>
+<p class="text-green-800 dark:text-green-300 text-lg font-normal leading-normal">
+                    Clase 1: ¿Qué es JavaScript y para qué sirve?
+                  </p>
+</div>
+<div class="border-b border-gray-200 dark:border-gray-700">
+<nav aria-label="Tabs" class="flex space-x-8">
+<a aria-current="page" class="border-primary text-primary whitespace-nowrap py-4 px-1 border-b-2 font-bold text-base" href="#">Temario</a>
+<a class="border-transparent text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-200 hover:border-gray-300 dark:hover:border-gray-600 whitespace-nowrap py-4 px-1 border-b-2 font-medium text-base" href="#">Recursos</a>
+<a class="border-transparent text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-200 hover:border-gray-300 dark:hover:border-gray-600 whitespace-nowrap py-4 px-1 border-b-2 font-medium text-base" href="#">Comentarios</a>
+<a class="border-transparent text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-200 hover:border-gray-300 dark:hover:border-gray-600 whitespace-nowrap py-4 px-1 border-b-2 font-medium text-base" href="#">Sobre el Instructor</a>
+</nav>
+</div>
+<div class="flex flex-col gap-8">
+<div class="flex flex-col gap-4">
+<h2 class="text-2xl font-bold text-gray-900 dark:text-white">Recursos de la clase</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<a class="flex items-start gap-4 p-4 bg-white dark:bg-background-dark border border-gray-200 dark:border-gray-800 rounded-xl hover:bg-gray-50 dark:hover:bg-gray-800/50 transition-colors" href="#">
+<div class="flex items-center justify-center size-10 rounded-lg bg-primary/10 text-primary">
+<span class="material-symbols-outlined">description</span>
+</div>
+<div class="flex flex-col">
+<p class="font-bold text-gray-900 dark:text-white">Guía de Inicio Rápido.pdf</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">PDF - 2.3 MB</p>
+</div>
+</a>
+<a class="flex items-start gap-4 p-4 bg-white dark:bg-background-dark border border-gray-200 dark:border-gray-800 rounded-xl hover:bg-gray-50 dark:hover:bg-gray-800/50 transition-colors" href="#">
+<div class="flex items-center justify-center size-10 rounded-lg bg-primary/10 text-primary">
+<span class="material-symbols-outlined">code</span>
+</div>
+<div class="flex flex-col">
+<p class="font-bold text-gray-900 dark:text-white">Ejemplos de Código.zip</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">ZIP - 5.1 MB</p>
+</div>
+</a>
+</div>
+</div>
+<div class="flex flex-col gap-6">
+<h2 class="text-2xl font-bold text-gray-900 dark:text-white">Comentarios (12)</h2>
+<div class="flex items-start gap-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 flex-shrink-0" data-alt="User avatar placeholder" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBocguU7fLRnzxAbNNhEMbSmFOXL8pyLXRHWvQW1TGjeCyYI2MYoXPKgym-X_Iby669B6sD5LHBGoIS-nAynRXDekq3LcMsaVqP_BPyyBy_7f9lxa_DqMbvOc5aqYdNdWjeqfTfpEZ4f3T_4bIpRJp8YgGfSh0d9Azvq57MHZcf2DhPB28sy7Des-0TdRC3q64xAtJs28Ivy0ywFDMjs1_BilHEryv4HWtpYhGTwdFFm_ibr5Awdgb25HDb0AGBBgd1kgC128DE1wWl");'></div>
+<div class="w-full">
+<textarea class="block w-full rounded-lg border-gray-300 bg-white dark:bg-gray-800 dark:border-gray-700 dark:text-white shadow-sm focus:border-primary focus:ring-primary placeholder:text-gray-400" placeholder="Añade un comentario..." rows="3"></textarea>
+<div class="mt-2 flex justify-end">
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-gray-900 text-sm font-bold leading-normal tracking-[0.015em] hover:bg-opacity-90 transition-opacity">
+<span class="truncate">Comentar</span>
+</button>
+</div>
+</div>
+</div>
+<div class="space-y-6">
+<div class="flex items-start gap-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 flex-shrink-0" data-alt="Photo of student María González" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAtXRLQSnis6bs-0aPPFiLtpw-DEGthNKbpvZQ-4T8-VaOVKJhGqYfCLRoE3vxhNtIXZVmvwCuUO67FWq_IOnhpqbFDXcfPhzE8zpgnsDw0hVXLAXMLvWoNSEW2EX8Tux4F_cQDdei2LbRi7QAAoSAM15TRfkj27DT1douNPUlDe_NMPB_Ss2dKRBqYABhecEYVr33VN2Scnq_aWtLGp5QQLVXIqj7t23KKJeJHwT_2jAQoCAnxWsxVIVrb3uXrMNXMbMzRAzXO8Ws9");'></div>
+<div class="flex flex-col gap-1 w-full">
+<div class="flex items-baseline justify-between">
+<p class="font-bold text-gray-900 dark:text-white">María González</p>
+<p class="text-xs text-gray-500 dark:text-gray-400">hace 2 horas</p>
+</div>
+<p class="text-gray-700 dark:text-gray-300">¡Excelente explicación! Me quedó mucho más claro el concepto de hoisting. Gracias, Juan.</p>
+<div class="flex items-center gap-4 mt-2">
+<button class="flex items-center gap-1 text-sm text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-primary transition-colors">
+<span class="material-symbols-outlined !text-base">thumb_up</span>
+<span>3</span>
+</button>
+<button class="flex items-center gap-1 text-sm text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-primary transition-colors">
+<span class="material-symbols-outlined !text-base">reply</span>
+<span>Responder</span>
+</button>
+</div>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 flex-shrink-0" data-alt="Photo of instructor Juan Pérez" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAa-Utx_b6B_VTrMqGAZ3nY3sdEa0bFRV9bz8Lqo16eM0hmoTKKQXXQsOMSBgX1bgAC-6OLyGB4vvNaFuFjBVefpvgUYgFdZrOOWnpGgXVLwjbUJz4N9J7vaOjDsd3gR45063mGZM0OZDq8ZaHcETrowcD_qCtczffazwSE-50upZpw7vpb0-yo1b4laG5gKuytiRwjG-49xt86c54g9BqOs1c3OE9m1zh-F5H0MmLz3UFkUC3Lfn8QcMP1e0DpHKyBelAfSu-TFjpH");'></div>
+<div class="flex flex-col gap-1 w-full bg-primary/5 dark:bg-primary/10 p-4 rounded-lg">
+<div class="flex items-baseline justify-between">
+<div class="flex items-center gap-2">
+<p class="font-bold text-gray-900 dark:text-white">Juan Pérez</p>
+<span class="px-2 py-0.5 text-xs font-semibold rounded-full bg-primary/20 text-green-800 dark:text-primary">Instructor</span>
+</div>
+<p class="text-xs text-gray-500 dark:text-gray-400">hace 1 hora</p>
+</div>
+<p class="text-gray-700 dark:text-gray-300">¡De nada, María! Me alegra que te haya sido útil. Es un concepto clave.</p>
+<div class="flex items-center gap-4 mt-2">
+<button class="flex items-center gap-1 text-sm text-gray-500 dark:text-gray-400 hover:text-primary dark:hover:text-primary transition-colors">
+<span class="material-symbols-outlined !text-base">thumb_up</span>
+<span>1</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="lg:col-span-1">
+<div class="sticky top-24 space-y-4">
+<div class="flex justify-between items-center">
+<h2 class="text-xl font-bold text-gray-900 dark:text-white">Temario del Curso</h2>
+<p class="text-sm text-gray-500 dark:text-gray-400">3/45 completado</p>
+</div>
+<div class="bg-white dark:bg-background-dark border border-gray-200 dark:border-gray-800 rounded-xl max-h-[calc(100vh-8rem)] overflow-y-auto">
+<div class="divide-y divide-gray-200 dark:divide-gray-800">
+<div>
+<button class="w-full flex justify-between items-center p-4 text-left font-bold text-gray-900 dark:text-white">
+<span>Módulo 1: Introducción a JavaScript</span>
+<span class="material-symbols-outlined text-gray-500">expand_less</span>
+</button>
+<div class="pb-2 px-2 space-y-1">
+<a class="flex justify-between items-center p-3 rounded-lg bg-primary/10 dark:bg-primary/20" href="#">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary !text-xl" style="font-variation-settings: 'FILL' 1">play_circle</span>
+<p class="font-medium text-primary">1. ¿Qué es JavaScript y para qué sirve?</p>
+</div>
+<span class="text-sm text-gray-500 dark:text-gray-400">10:32</span>
+</a>
+<a class="flex justify-between items-center p-3 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800/50 transition-colors" href="#">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-gray-500 !text-xl">play_circle</span>
+<p class="text-gray-700 dark:text-gray-300">2. Configuración del entorno</p>
+</div>
+<span class="text-sm text-gray-500 dark:text-gray-400">15:10</span>
+</a>
+<a class="flex justify-between items-center p-3 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800/50 transition-colors" href="#">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-gray-500 !text-xl">article</span>
+<p class="text-gray-700 dark:text-gray-300">3. Recursos y lecturas</p>
+</div>
+<span class="text-sm text-gray-500 dark:text-gray-400">Lectura</span>
+</a>
+</div>
+</div>
+<div>
+<button class="w-full flex justify-between items-center p-4 text-left font-bold text-gray-900 dark:text-white">
+<span>Módulo 2: Fundamentos</span>
+<span class="material-symbols-outlined text-gray-500">expand_more</span>
+</button>
+</div>
+<div>
+<button class="w-full flex justify-between items-center p-4 text-left font-bold text-gray-900 dark:text-white">
+<span>Módulo 3: JavaScript en el Navegador</span>
+<span class="material-symbols-outlined text-gray-500">expand_more</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

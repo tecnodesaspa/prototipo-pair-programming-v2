@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>Eventos de la Escuela</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&amp;display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#13ec5b",
+            "background-light": "#f6f8f6",
+            "background-dark": "#102216",
+            "text-light": "#0d1b12",
+            "text-dark": "#f6f8f6",
+            "card-light": "#ffffff",
+            "card-dark": "#182c1f",
+            "border-light": "#cfe7d7",
+            "border-dark": "#2a4b36"
+          },
+          fontFamily: {
+            "display": ["Lexend", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+  <style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-display">
+  <div class="relative flex min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+    <div class="layout-container flex h-full grow flex-col">
+      <div class="md:px-10 lg:px-20 xl:px-40 flex flex-1 justify-center">
+        <div class="layout-content-container flex flex-col flex-1">
+          <!-- TopNavBar -->
+          <header
+            class="relative flex items-center justify-between whitespace-nowrap border-b border-solid border-border-light dark:border-border-dark px-4 md:px-10 py-3">
+            <div class="flex items-center gap-8">
+              <div class="flex items-center gap-4 text-text-light dark:text-text-dark">
+                <div class="size-6 text-primary">
+                  <svg fill="currentColor" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                    <g clip-path="url(#clip0_6_535)">
+                      <path clip-rule="evenodd"
+                        d="M47.2426 24L24 47.2426L0.757355 24L24 0.757355L47.2426 24ZM12.2426 21H35.7574L24 9.24264L12.2426 21Z"
+                        fill-rule="evenodd"></path>
+                    </g>
+                    <defs>
+                      <clippath id="clip0_6_535">
+                        <rect fill="white" height="48" width="48"></rect>
+                      </clippath>
+                    </defs>
+                  </svg>
+                </div>
+                <a href="/"
+                  class="text-text-light dark:text-text-dark text-lg font-bold leading-tight tracking-[-0.015em]">
+                  PairProgramming</a>
+              </div>
+            </div>
+            <nav id="navMenu" class="hidden lg:flex flex-1 justify-end gap-8">
+              <div class="flex items-center gap-9">
+                <a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal"
+                  href="/cursos">Cursos</a>
+                <a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal" href="/rutas">Rutas de
+                  Aprendizaje</a>
+                <a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal" href="/blog">Blog</a>
+                <a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal"
+                  href="/precios">Precios</a>
+              </div>
+              <div class="hidden lg:flex items-center gap-4">
+                <a href="/perfil" class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10"
+                  data-alt="User profile picture" style='background-image: url("../assets/imgs/no-profile.jpg");'>
+                </a>
+              </div>
+            </nav>
+            <div class="lg:hidden flex items-center gap-2">
+              <a href="/perfil" class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10"
+                data-alt="User profile picture" style='background-image: url("../assets/imgs/no-profile.jpg");'>
+              </a>
+              <button id="btnMenu" class="text-text-light dark:text-text-dark p-2">
+                <span class="material-symbols-outlined text-3xl">menu</span>
+              </button>
+            </div>
+          </header>
+          <main class="flex flex-1 justify-center py-5">
+            <div class="layout-content-container flex flex-col w-full max-w-6xl px-4 md:px-8">
+              <!-- HeroSection -->
+              <div class="w-full @container">
+                <div class="flex flex-col gap-6 p-4 py-10 @[480px]:gap-8 @[960px]:flex-row @[960px]:items-center">
+                  <div class="flex flex-col gap-6 @[480px]:gap-8 @[960px]:justify-center">
+                    <div class="flex flex-col gap-2 text-left">
+                      <h1 class="text-4xl font-black leading-tight tracking-[-0.033em] @[480px]:text-5xl">
+                        Conferencia Anual de Desarrollo Web
+                      </h1>
+                      <h2
+                        class="text-base font-normal leading-normal text-text-light-secondary dark:text-text-dark-secondary">
+                        Únete a los líderes de la industria para explorar las últimas tendencias en frontend, backend y
+                        DevOps. ¡No te pierdas el evento más grande del año!
+                      </h2>
+                    </div>
+                    <button
+                      class="flex w-fit min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-5 bg-primary text-text-light-primary text-base font-bold leading-normal tracking-[0.015em]">
+                      <span class="truncate">Regístrate Ahora</span>
+                    </button>
+                  </div>
+                  <div
+                    class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-xl @[480px]:h-auto @[480px]:min-w-[400px] @[960px]:w-2/3"
+                    data-alt="Promotional image for the annual web development conference featuring abstract code graphics."
+                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDik4FM5qRybqIfbXNPIjr2iIQS8yhXP3PGyld28lZlgND7mF3hES2NIkaTdayg8ZxikNItJ0r-rpYZQcunjRfEs-3B28Vqi58l2JwjGMGP5DLNj2x8EACzgR-jqPT5ECkVRb5fIuUeFpUXxkuT0UEpqmyzghPlvbUsIULg1YTQH2hw82RoMH8f4k-f8aA-G_lzu0wkiVUCWfhpcry_h36QgxHB1Ev5dsXVDGSzzUs3YlXOqFnabldBg85IRWNfb-ga9Wl91E3req0D");'>
+                  </div>
+                </div>
+              </div>
+              <div class="flex flex-col gap-4 py-8">
+                <h3 class="px-4 text-2xl font-bold">Próximos Eventos</h3>
+                <!-- Filters & Search -->
+                <div class="flex flex-col md:flex-row gap-4 px-4 py-3">
+                  <div class="flex-grow">
+                    <label class="flex flex-col min-w-40 h-12 w-full">
+                      <div class="flex w-full flex-1 items-stretch rounded-lg h-full">
+                        <div
+                          class="text-text-light-secondary dark:text-text-dark-secondary flex bg-surface-light dark:bg-surface-dark items-center justify-center pl-4 rounded-l-lg">
+                          <span class="material-symbols-outlined">search</span>
+                        </div>
+                        <input
+                          class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-text-light-primary dark:text-text-dark-primary focus:outline-0 focus:ring-2 focus:ring-primary/50 border-none bg-surface-light dark:bg-surface-dark h-full placeholder:text-text-light-secondary placeholder:dark:text-text-dark-secondary px-4 rounded-l-none pl-2 text-base font-normal leading-normal"
+                          placeholder="Buscar por tema o ponente..." value="" />
+                      </div>
+                    </label>
+                  </div>
+                  <div class="flex gap-3 overflow-x-auto pb-2">
+                    <button
+                      class="flex h-12 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-surface-light dark:bg-surface-dark pl-4 pr-3">
+                      <p class="text-sm font-medium">Tipo de Evento</p>
+                      <span class="material-symbols-outlined text-xl">expand_more</span>
+                    </button>
+                    <button
+                      class="flex h-12 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-surface-light dark:bg-surface-dark pl-4 pr-3">
+                      <p class="text-sm font-medium">Fecha</p>
+                      <span class="material-symbols-outlined text-xl">expand_more</span>
+                    </button>
+                    <button
+                      class="flex h-12 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-surface-light dark:bg-surface-dark pl-4 pr-3">
+                      <p class="text-sm font-medium">Categoría</p>
+                      <span class="material-symbols-outlined text-xl">expand_more</span>
+                    </button>
+                  </div>
+                  <div class="hidden lg:flex min-w-[240px]">
+                    <div
+                      class="flex h-12 flex-1 items-center justify-center rounded-lg bg-surface-light dark:bg-surface-dark p-1">
+                      <label
+                        class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-lg px-2 has-[:checked]:bg-background-light has-[:checked]:dark:bg-background-dark has-[:checked]:shadow-sm has-[:checked]:text-text-light-primary has-[:checked]:dark:text-text-dark-primary text-text-light-secondary dark:text-text-dark-secondary text-sm font-medium">
+                        <span class="material-symbols-outlined mr-2">grid_view</span>
+                        <span class="truncate">Tarjeta</span>
+                        <input checked="" class="invisible w-0" name="view-toggle" type="radio" value="grid" />
+                      </label>
+                      <label
+                        class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-lg px-2 has-[:checked]:bg-background-light has-[:checked]:dark:bg-background-dark has-[:checked]:shadow-sm has-[:checked]:text-text-light-primary has-[:checked]:dark:text-text-dark-primary text-text-light-secondary dark:text-text-dark-secondary text-sm font-medium">
+                        <span class="material-symbols-outlined mr-2">list</span>
+                        <span class="truncate">Lista</span>
+                        <input class="invisible w-0" name="view-toggle" type="radio" value="list" />
+                      </label>
+                    </div>
+                  </div>
+                </div>
+                <!-- Event Cards Grid -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 p-4">
+                  <!-- Card 1 -->
+                  <div
+                    class="flex flex-col gap-4 rounded-xl bg-background-light dark:bg-surface-dark overflow-hidden border border-surface-light dark:border-surface-dark shadow-sm hover:shadow-lg transition-shadow">
+                    <div class="w-full bg-center bg-no-repeat aspect-video bg-cover"
+                      data-alt="Event banner for 'Introducción a React Hooks'"
+                      style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA-pXpRH1PjXPoUG6NvidnYNcvLvF1ZqZCIHmghMJRzF57F_QYBiR2IcWeXABAme17Ewr_l8ugQBQqg1wCuXeQH0eGV9zGk9BmElhB1wklYTEkLl6J9D_jXIRVpld1GBgbSwhPAk7zGMAH382tH7DSYv1FvqNSe2ruJqZzm55NksyhPYAjC7uXKAudhi_bp7FEfrrUu9I7e9yULl5XrqJpXTvNIDSUEz7YNchOrchCDknbE2bZfrMCJ6wiYfb5JiB4b2bAkdrJHpho_");'>
+                    </div>
+                    <div class="flex flex-col gap-4 p-4 pt-0">
+                      <div class="flex items-center justify-between">
+                        <span
+                          class="text-xs font-bold uppercase tracking-wider text-blue-500 bg-blue-500/10 px-2 py-1 rounded">Webinar</span>
+                        <p class="text-sm font-medium text-text-light-secondary dark:text-text-dark-secondary">25 Oct,
+                          18:00 GMT-5</p>
+                      </div>
+                      <h4 class="text-lg font-bold leading-tight">Introducción a React Hooks</h4>
+                      <div class="flex items-center gap-3">
+                        <img class="size-8 rounded-full object-cover" data-alt="Avatar of speaker Carlos Vega"
+                          src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLQ_PdKFaK-RF16giwkU6texJ4OQWXEOP9Ysn8tOs3xRf3Lo8h1TfZL3BSo4yQsQvNtt9EG8DdcZiWI6PjwdPPtPD0VNBz5q1YRjb2TxNh4WC84Ak7O2GCFSv7hnbsRTBcm663VMtnuBeHPPhL8Hc2Buq0X_NGlOU7aaNdbNHVerBBVwnjnHXYniSovhuj9ds7IUbGxGRg-13UYJdClgZB8h0nHn9xpdcH7nWz6rveRy2YuxnI4UF4BITIFQMVggku5lqIJCJnxvwR" />
+                        <p class="text-sm font-medium">Carlos Vega</p>
+                      </div>
+                      <button
+                        class="mt-2 w-full flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary/20 text-primary text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary/30 transition-colors">
+                        <span class="truncate">Ver Detalles</span>
+                      </button>
+                    </div>
+                  </div>
+                  <!-- Card 2 -->
+                  <div
+                    class="flex flex-col gap-4 rounded-xl bg-background-light dark:bg-surface-dark overflow-hidden border border-surface-light dark:border-surface-dark shadow-sm hover:shadow-lg transition-shadow">
+                    <div class="w-full bg-center bg-no-repeat aspect-video bg-cover"
+                      data-alt="Event banner for 'Taller de Despliegue con Docker'"
+                      style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDk_Xg8zQN2un8rdFMPDc8mVuxxkij2hLwqZMxr-nolb4HDp7g26Gqp3v2WppPbkPR62IymX2r0bxGF47GCRnEUOJtZT4yh8oGMRN90D4WMgX2cxNpDVEjn3GkEKFvKbejK77blxd9hLQusbP0xx-O6XmFyPFnUPWAi1bY82I7EUQp58hSlS-eRSm89IuIPrUajOCsAF23rl5qNu8Y1TpgqXhE89KRsgGP6Nw1Es0U4zajKv0vaRHaU56EVk-YTPf8D7WPf-cxXOk_d");'>
+                    </div>
+                    <div class="flex flex-col gap-4 p-4 pt-0">
+                      <div class="flex items-center justify-between">
+                        <span
+                          class="text-xs font-bold uppercase tracking-wider text-purple-500 bg-purple-500/10 px-2 py-1 rounded">Taller</span>
+                        <p class="text-sm font-medium text-text-light-secondary dark:text-text-dark-secondary">02 Nov,
+                          10:00 GMT-5</p>
+                      </div>
+                      <h4 class="text-lg font-bold leading-tight">Taller de Despliegue con Docker</h4>
+                      <div class="flex items-center gap-3">
+                        <img class="size-8 rounded-full object-cover" data-alt="Avatar of speaker Ana Torres"
+                          src="https://lh3.googleusercontent.com/aida-public/AB6AXuCAJZbPedf4z1AoQNVlIF-JEyIPXsJpEB_ci64aaG9zNqHEP35mH5ddESrp-_jGRdn6Lo_gJN1Woxs_555dB8KqDzwnloOnhxp9Pnzkk-nbhbilTsBHuS3uTdEnJ7zxdc_QqGORFqwyYGnfs5HF2mhvOI54gXue7oK3AwMhG688r_VKUG6xzUiiB24QuEW0tzjfnUMAsR0NyFAheyC4eJQY-nElHmjeTXZVdecGiU_UliwpXvEF9P-qD8mFzR18im93z0zIWGXyYVJr" />
+                        <p class="text-sm font-medium">Ana Torres</p>
+                      </div>
+                      <button
+                        class="mt-2 w-full flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-text-light-primary text-sm font-bold leading-normal tracking-[0.015em]">
+                        <span class="truncate">Registrarse</span>
+                      </button>
+                    </div>
+                  </div>
+                  <!-- Card 3 -->
+                  <div
+                    class="flex flex-col gap-4 rounded-xl bg-background-light dark:bg-surface-dark overflow-hidden border border-surface-light dark:border-surface-dark shadow-sm hover:shadow-lg transition-shadow">
+                    <div class="w-full bg-center bg-no-repeat aspect-video bg-cover"
+                      data-alt="Event banner for 'Charla sobre IA Generativa'"
+                      style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuABoLpZI_lL-sFEGyqJxuzvAomHDfsnO2uxmVzTM4MjFX5IrYaOa4Ev8duOcyOyiRMl55_bhJ1rxBCaCGcjXkGhaCSNjJBBAHPjLQ37-Mwr0-96sceG9fTbGi7xb-dV5uT3V9XgldVK4D2vKbMYSwUS4z_teC1GcBfhgs18mp6mMFKbMMJwRwyfJCySB1WWhvk7TRqFb_-HW5qRdwn8M9qN48w-pFjA8n_ckYAEU8RfSqvwVYV2wL610HR8PIDYMaU46EKojNvSV2cq");'>
+                    </div>
+                    <div class="flex flex-col gap-4 p-4 pt-0">
+                      <div class="flex items-center justify-between">
+                        <span
+                          class="text-xs font-bold uppercase tracking-wider text-orange-500 bg-orange-500/10 px-2 py-1 rounded">Charla</span>
+                        <p class="text-sm font-medium text-text-light-secondary dark:text-text-dark-secondary">15 Nov,
+                          19:00 GMT-5</p>
+                      </div>
+                      <h4 class="text-lg font-bold leading-tight">El Futuro es Ahora: Charla sobre IA Generativa</h4>
+                      <div class="flex items-center gap-3">
+                        <img class="size-8 rounded-full object-cover" data-alt="Avatar of speaker Javier Ríos"
+                          src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsLTc79qbU85dRfmXomhxOEMY0rlMLgLOylJdLHz5864mL1GnyLZXQsp5ZIeVFvkB8ipTKff7K_pc5-IWnJPV59mIqL2mNujoMOl-VxSb21sYANedAodDvgaIlYhCU8UOa28KrYsaom38znAxYY0wk6Dc0UtZYhFjbt65voZMkFhIOHX1YTThPrZokOsZwzwK6wtsZHL3JP9U6_fEOCdtmiaI6cGwgaZO_pw0XiTeWDCBoIK-h0SjUGtf5_Wl2kgwLdTokPBMdMg1A" />
+                        <p class="text-sm font-medium">Javier Ríos</p>
+                      </div>
+                      <button
+                        class="mt-2 w-full flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary/20 text-primary text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary/30 transition-colors">
+                        <span class="truncate">Ver Detalles</span>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+                <!-- Pagination -->
+                <div class="flex items-center justify-center gap-4 p-4 mt-8">
+                  <button
+                    class="flex h-10 w-10 cursor-pointer items-center justify-center overflow-hidden rounded-full bg-surface-light dark:bg-surface-dark text-text-light-secondary dark:text-text-dark-secondary hover:bg-primary/20 dark:hover:bg-primary/20 hover:text-primary dark:hover:text-primary transition-colors">
+                    <span class="material-symbols-outlined">chevron_left</span>
+                  </button>
+                  <button
+                    class="flex h-10 w-10 cursor-pointer items-center justify-center overflow-hidden rounded-full bg-primary/20 text-primary text-sm font-bold">1</button>
+                  <button
+                    class="flex h-10 w-10 cursor-pointer items-center justify-center overflow-hidden rounded-full text-text-light-secondary dark:text-text-dark-secondary hover:bg-surface-light dark:hover:bg-surface-dark text-sm font-medium">2</button>
+                  <button
+                    class="flex h-10 w-10 cursor-pointer items-center justify-center overflow-hidden rounded-full text-text-light-secondary dark:text-text-dark-secondary hover:bg-surface-light dark:hover:bg-surface-dark text-sm font-medium">3</button>
+                  <button
+                    class="flex h-10 w-10 cursor-pointer items-center justify-center overflow-hidden rounded-full bg-surface-light dark:bg-surface-dark text-text-light-secondary dark:text-text-dark-secondary hover:bg-primary/20 dark:hover:bg-primary/20 hover:text-primary dark:hover:text-primary transition-colors">
+                    <span class="material-symbols-outlined">chevron_right</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </main>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="../main.js"></script>
+</body>
+
+</html>

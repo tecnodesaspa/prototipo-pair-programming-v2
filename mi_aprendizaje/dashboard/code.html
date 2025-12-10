@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Mi aprendizaje/Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+        }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#13ec5b",
+              "background-light": "#f6f8f6",
+              "background-dark": "#102216",
+            },
+            fontFamily: {
+              "display": ["Lexend", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+</head>
+<body class="font-display bg-white text-gray-800">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<div class="px-4 sm:px-8 md:px-16 lg:px-24 xl:px-40 flex flex-1 justify-center py-5">
+<div class="layout-content-container flex flex-col max-w-[960px] flex-1 w-full">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-gray-200 px-4 sm:px-6 lg:px-10 py-3">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-4 text-gray-800">
+<div class="size-6 text-primary">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_6_319)">
+<path d="M8.57829 8.57829C5.52816 11.6284 3.451 15.5145 2.60947 19.7452C1.76794 23.9758 2.19984 28.361 3.85056 32.3462C5.50128 36.3314 8.29667 39.7376 11.8832 42.134C15.4698 44.5305 19.6865 45.8096 24 45.8096C28.3135 45.8096 32.5302 44.5305 36.1168 42.134C39.7033 39.7375 42.4987 36.3314 44.1494 32.3462C45.8002 28.361 46.2321 23.9758 45.3905 19.7452C44.549 15.5145 42.4718 11.6284 39.4217 8.57829L24 24L8.57829 8.57829Z" fill="currentColor"></path>
+</g>
+<defs>
+<clipPath id="clip0_6_319"><rect fill="white" height="48" width="48"></rect></clipPath>
+</defs>
+</svg>
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-[-0.015em]">CodeLearn</h2>
+</div>
+<label class="hidden md:flex flex-col min-w-40 !h-10 max-w-64">
+<div class="flex w-full flex-1 items-stretch rounded-lg h-full">
+<div class="text-gray-400 flex border border-r-0 border-gray-200 bg-gray-50 items-center justify-center pl-4 rounded-l-lg">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-gray-800 focus:outline-0 focus:ring-0 border border-l-0 border-gray-200 bg-gray-50 focus:border-gray-200 h-full placeholder:text-gray-400 px-4 rounded-l-none pl-2 text-base font-normal leading-normal" placeholder="Search" value=""/>
+</div>
+</label>
+</div>
+<div class="flex flex-1 justify-end gap-4 md:gap-8">
+<div class="hidden sm:flex items-center gap-6 md:gap-9">
+<a class="text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Cursos</a>
+<a class="text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Rutas</a>
+<a class="text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Comunidad</a>
+<a class="text-sm font-medium leading-normal hover:text-primary transition-colors" href="#">Blog</a>
+</div>
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 bg-gray-100 hover:bg-gray-200 text-gray-800 gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-2.5 transition-colors">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" data-alt="User avatar with a colorful abstract background" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCYJZMhm4zfpBnsD1t_3PII1ub73G3rjqA7J6EBBWACDK3gTQemHOOk3QytfPZOWaeKNj9naFt-MGcoY1z5i53yC7PQsQjHoKBP-t9X_PFo1d73Z05jyF6cVs5IwHZclnLJmI0dllw82rNsxsEFmsSq8d07lYIakeVl4ZPOpIB9Lvf8n2Ktv4-AGmy3ZBBzXZD1coyS6r2iFvoC3SSRYX8eHFBjHvLNsCFBKIQgmDfpr5so_n8SK07JKXw1QzEy0IDzr-Zx2qjGYcMP");'></div>
+</div>
+</header>
+<main class="flex-1 mt-8">
+<div class="flex flex-wrap justify-between gap-3 p-4">
+<div class="flex min-w-72 flex-col gap-3">
+<p class="text-4xl font-black leading-tight tracking-[-0.033em]">¡Hola, Alex! Sigue así.</p>
+<p class="text-base font-normal leading-normal text-gray-600">Bienvenido a tu centro de aprendizaje.</p>
+</div>
+</div>
+<h2 class="text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5 mt-4">Continúa tu aprendizaje</h2>
+<div class="flex overflow-x-auto [-ms-scrollbar-style:none] [scrollbar-width:none] [&amp;::-webkit-scrollbar]:hidden">
+<div class="flex items-stretch p-4 gap-4">
+<div class="flex h-full flex-1 flex-col gap-4 rounded-xl bg-gray-50 border border-gray-200 shadow-sm min-w-64">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-t-xl flex flex-col" data-alt="Course thumbnail for Python Fundamentals with a snake logo" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB9K109FCYt-Cib8gZlDank8Un0kYXbzdjOHWPA_L99ukgvy2LzuQ8Dtsh_6jcB62mnJsaodh5B8fABrD44ahT8R-ECUbnaqO38PsE-tjlDQun7RARXogHQEwCmNILZhE_YIivxX_Qwby1hDpAelqhgyK8d5yQshd-qwi0XTNm2EWvHCBN6Yx2DyfX_dsHg4rl3TcSJnbQO3zBYVCafvcB8upQnFm_TOP1A6i8TtP1Q2O5bKFXZRZL3JClq7NYDUM1dS7m66G3rnYJQ");'></div>
+<div class="flex flex-col flex-1 justify-between p-4 pt-0 gap-4">
+<div>
+<p class="text-base font-medium leading-normal">Fundamentos de Python</p>
+<p class="text-sm font-normal leading-normal text-gray-500 mt-1">Progreso: 75%</p>
+<div class="w-full bg-gray-200 rounded-full h-1.5 mt-2">
+<div class="bg-primary h-1.5 rounded-full" style="width: 75%"></div>
+</div>
+</div>
+<button class="flex min-w-[84px] w-full max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-black text-sm font-bold leading-normal tracking-[0.015em] hover:opacity-90 transition-opacity">
+<span class="truncate">Continuar clase</span>
+</button>
+</div>
+</div>
+<div class="flex h-full flex-1 flex-col gap-4 rounded-xl bg-gray-50 border border-gray-200 shadow-sm min-w-64">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-t-xl flex flex-col" data-alt="Course thumbnail for Advanced Javascript with code snippets" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCYSa5sxAwjs9Ms8fzcdbgR-LTOwwInyeQv5s9C8DQwd9Z_fwnAlQ3KPUXVkxEuFL5UR21vHqfhLn4N2n-qeAf94tnn1VWkPh--pD_ew_u_OnJaRHJ3M2Yn3nBUd8WND5C_AvwjRFq7iwxItkIZKc2Afn7En5waN3qk4WF9z5NOIQJbEEGXiBiM0tm_IUwH_x6uFX774GafR8_ZBLiVAyIKdgMKhrl_dPCH94piZuiILJHFFO8L6H-yHu-YwDb2hhaG3ad0XIY_FyzG");'></div>
+<div class="flex flex-col flex-1 justify-between p-4 pt-0 gap-4">
+<div>
+<p class="text-base font-medium leading-normal">JavaScript Avanzado: Patrones de Diseño</p>
+<p class="text-sm font-normal leading-normal text-gray-500 mt-1">Progreso: 40%</p>
+<div class="w-full bg-gray-200 rounded-full h-1.5 mt-2">
+<div class="bg-primary h-1.5 rounded-full" style="width: 40%"></div>
+</div>
+</div>
+<button class="flex min-w-[84px] w-full max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-black text-sm font-bold leading-normal tracking-[0.015em] hover:opacity-90 transition-opacity">
+<span class="truncate">Continuar clase</span>
+</button>
+</div>
+</div>
+<div class="flex h-full flex-1 flex-col gap-4 rounded-xl bg-gray-50 border border-gray-200 shadow-sm min-w-64">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-t-xl flex flex-col" data-alt="Course thumbnail for UX design principles with wireframes" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCRkefLMYTrQrxsf358Uc--L4VLPg853S9BMYUHFPfljjHCCmWflZpC-bqjENdYAPYVhaqYvbSO35ojqu8bharrrbnOxM2V2HNLt4HN7huQKuy4CQUSME1ARvOzujoiBFFxAyxsNULmwbXe0VR2Bof4phPqZGauN-e7_tPswOrcYs2nVWbQLVX61tlGqq969CnX2TFfzejYFHRXSayrSRVsLW1SG0OofM-YIvoKT91O0slNFKisoOFSSALt-hEgBlyv6pEsEQiTKhOt");'></div>
+<div class="flex flex-col flex-1 justify-between p-4 pt-0 gap-4">
+<div>
+<p class="text-base font-medium leading-normal">Principios de Diseño UX</p>
+<p class="text-sm font-normal leading-normal text-gray-500 mt-1">Progreso: 15%</p>
+<div class="w-full bg-gray-200 rounded-full h-1.5 mt-2">
+<div class="bg-primary h-1.5 rounded-full" style="width: 15%"></div>
+</div>
+</div>
+<button class="flex min-w-[84px] w-full max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-black text-sm font-bold leading-normal tracking-[0.015em] hover:opacity-90 transition-opacity">
+<span class="truncate">Continuar clase</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<h2 class="text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5 mt-8">Tus Logros y Certificados</h2>
+<div class="p-4">
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+<div class="flex items-center gap-4 p-4 rounded-xl bg-gray-50 border border-gray-200 shadow-sm">
+<div class="flex-shrink-0 bg-primary/20 p-3 rounded-full">
+<span class="material-symbols-outlined text-primary text-3xl">workspace_premium</span>
+</div>
+<div>
+<p class="font-bold">Certificado de React.js</p>
+<p class="text-sm text-gray-500">Obtenido: 15/05/2024</p>
+</div>
+</div>
+<div class="flex items-center gap-4 p-4 rounded-xl bg-gray-50 border border-gray-200 shadow-sm">
+<div class="flex-shrink-0 bg-primary/20 p-3 rounded-full">
+<span class="material-symbols-outlined text-primary text-3xl">workspace_premium</span>
+</div>
+<div>
+<p class="font-bold">Insignia: HTML Básico</p>
+<p class="text-sm text-gray-500">Obtenido: 01/03/2024</p>
+</div>
+</div>
+<div class="flex items-center gap-4 p-4 rounded-xl bg-gray-50 border border-gray-200 shadow-sm">
+<div class="flex-shrink-0 bg-primary/20 p-3 rounded-full">
+<span class="material-symbols-outlined text-primary text-3xl">workspace_premium</span>
+</div>
+<div>
+<p class="font-bold">Insignia: CSS Grid</p>
+<p class="text-sm text-gray-500">Obtenido: 22/03/2024</p>
+</div>
+</div>
+</div>
+</div>
+<h2 class="text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5 mt-8">Recomendado para ti</h2>
+<div class="flex overflow-x-auto [-ms-scrollbar-style:none] [scrollbar-width:none] [&amp;::-webkit-scrollbar]:hidden">
+<div class="flex items-stretch p-4 gap-4">
+<div class="flex h-full flex-1 flex-col gap-4 rounded-xl bg-gray-50 border border-gray-200 shadow-sm min-w-64">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-t-xl flex flex-col" data-alt="Course thumbnail for Node.js" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD9IQw_C1wgWS2tlmNE-ot7JNCAmwTHNe95XPFggTMg7GHOt5M3N452WZah_HJ4lSUzMOcAj8G9739l6XVb9rc8vaq0khR5hnwQ6_j9r9MpNoKXP2j_8xE9KVWBlT0H75wul-z5mdlyjsC8gwyU5NK3cPd2TNkHrwh8HkCQpBSIJz1DH36924EnZV5ydjEwPlRJ3M0EmiFBKdNbHlyXElTSoWvWLJWY7qfvHTI3uPLAJ8ff66co_F--oAtoRKN6zMtyBwsR7suNBqxD");'></div>
+<div class="flex flex-col flex-1 justify-between p-4 pt-0 gap-4">
+<p class="text-base font-medium leading-normal">Backend con Node.js</p>
+<button class="flex min-w-[84px] w-full max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary/20 text-primary text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary/30 transition-colors">
+<span class="truncate">Explorar curso</span>
+</button>
+</div>
+</div>
+<div class="flex h-full flex-1 flex-col gap-4 rounded-xl bg-gray-50 border border-gray-200 shadow-sm min-w-64">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-t-xl flex flex-col" data-alt="Course thumbnail for database design" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCjDScQN74R3j7X0TvI7oSUqRBhcVTDzsYsWUgDGlD-SdpQur9XAxyym3opGYdpdL8Lf-TrMCrt5hTH8viy5fdpwzSUwvGRhcacSNT3VW86ygp41JLjq6fuFk68PKWgRiqiaz7hRntMkSAHu7XO4d_Iil-fFShUwA_MDzwv4_Zo3tgKg9bC2xlyIVrdXyeFAl2yYgmf6gwOu8C6dx87CnyS2tknfOtsoPYlx1SvmAMau6W3MsYlZJ6IQlDFsJgKN2M9w3de9akeAKGC");'></div>
+<div class="flex flex-col flex-1 justify-between p-4 pt-0 gap-4">
+<p class="text-base font-medium leading-normal">Diseño de Bases de Datos</p>
+<button class="flex min-w-[84px] w-full max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary/20 text-primary text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary/30 transition-colors">
+<span class="truncate">Explorar curso</span>
+</button>
+</div>
+</div>
+<div class="flex h-full flex-1 flex-col gap-4 rounded-xl bg-gray-50 border border-gray-200 shadow-sm min-w-64">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-t-xl flex flex-col" data-alt="Course thumbnail for CI/CD with code pipelines" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDEmrYVyJbH8_FW28BlFi404seB_FP2lcD9r76JV2Dw2e-CosTZ4k7xTFhVivR5n3pyKo2Yg0fMuSDC8Jezvj1PwT1QJZ8F-H26sRetpwScS1BUP9uPNN6s9MyCh5TsriiyJfJcPMeM9qwA9hIwB-xNkns1pafIvVoCQdWx7zDq4EWrVNrG7xJmH_8KTkdFZDdyOErVbZtFg9NdTMs7s_n13iCMDfPh9iAmTenFS84dFR9FXXGdEwRxSA_baS-V9sFUchHfs6VZsvtV");'></div>
+<div class="flex flex-col flex-1 justify-between p-4 pt-0 gap-4">
+<p class="text-base font-medium leading-normal">Fundamentos de CI/CD</p>
+<button class="flex min-w-[84px] w-full max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary/20 text-primary text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary/30 transition-colors">
+<span class="truncate">Explorar curso</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+</div>
+</div>
+
+</body></html>
